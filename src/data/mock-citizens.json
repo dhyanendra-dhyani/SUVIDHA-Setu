@@ -1,0 +1,88 @@
+[
+    {
+        "id": "citizen_1",
+        "name": "Rajesh Kumar",
+        "maskedName": "Raj**h K***r",
+        "dob": "●●/●●/19●●",
+        "address": "A-4**, Sector **, Mumbai, Maharashtra",
+        "maskedAadhaar": "●●●● ●●●● 3421",
+        "phone": "●●●●●●7834",
+        "email": "raj***@gmail.com",
+        "connections": [
+            {
+                "type": "electricity",
+                "provider": "BSES Rajdhani",
+                "consumerId": "BSES8821",
+                "status": "active",
+                "icon": "⚡"
+            },
+            {
+                "type": "water",
+                "provider": "MCGM Water Supply",
+                "consumerId": "MCG4432",
+                "status": "active",
+                "icon": "💧"
+            },
+            {
+                "type": "gas",
+                "provider": "Mahanagar Gas Ltd",
+                "consumerId": "MGL9910",
+                "status": "active",
+                "icon": "🔥"
+            }
+        ],
+        "digilockerDocs": 5
+    },
+    {
+        "id": "citizen_2",
+        "name": "Priya Sharma",
+        "maskedName": "Pr**a Sh***a",
+        "dob": "●●/●●/19●●",
+        "address": "B-12, Andheri East, Mumbai, Maharashtra",
+        "maskedAadhaar": "●●●● ●●●● 5678",
+        "phone": "●●●●●●2345",
+        "connections": [
+            {
+                "type": "electricity",
+                "provider": "Adani Electricity",
+                "consumerId": "ADE7745",
+                "status": "active",
+                "icon": "⚡"
+            },
+            {
+                "type": "water",
+                "provider": "MCGM Water Supply",
+                "consumerId": "MCG1198",
+                "status": "active",
+                "icon": "💧"
+            }
+        ],
+        "digilockerDocs": 3
+    },
+    {
+        "id": "citizen_3",
+        "name": "Mohammed Ali",
+        "maskedName": "Moh***d A**",
+        "dob": "●●/●●/19●●",
+        "address": "C-78, Bandra West, Mumbai, Maharashtra",
+        "maskedAadhaar": "●●●● ●●●● 9012",
+        "phone": "●●●●●●6789",
+        "connections": [
+            {
+                "type": "electricity",
+                "provider": "BSES Yamuna",
+                "consumerId": "BSY3356",
+                "status": "active",
+                "icon": "⚡"
+            },
+            {
+                "type": "gas",
+                "provider": "Indraprastha Gas",
+                "consumerId": "IGL2244",
+                "status": "active",
+                "icon": "🔥"
+            }
+        ],
+        "digilockerDocs": 4
+    }
+]

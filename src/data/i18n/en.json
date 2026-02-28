@@ -1,0 +1,277 @@
+{
+    "app": {
+        "title": "SUVIDHA",
+        "subtitle": "Smart Urban Virtual Interactive Digital Helpdesk Assistant",
+        "cdac": "C-DAC | MeitY",
+        "prototype": "PROTOTYPE MODE"
+    },
+    "attract": {
+        "touch": "TOUCH ANYWHERE TO START",
+        "welcome": "👋 Namaskar! Welcome to SUVIDHA",
+        "clock": "Digital Clock"
+    },
+    "language": {
+        "title": "Choose Your Language",
+        "subtitle": "अपनी भाषा चुनें",
+        "detected": "Detected: Maharashtra, India — Showing regional languages first",
+        "more": "More Languages",
+        "selected": "selected. Let's proceed."
+    },
+    "interaction": {
+        "title": "How would you like to proceed?",
+        "voice": {
+            "title": "Speak to complete tasks",
+            "subtitle": "बोल कर काम करें",
+            "cta": "Start Speaking",
+            "f1": "AI Voice Assistant",
+            "f2": "Multilingual",
+            "f3": "Hands-free",
+            "f4": "Powered by Gemini"
+        },
+        "touch": {
+            "title": "Tap screen to navigate",
+            "subtitle": "Touch करके काम करें",
+            "cta": "Start Touching",
+            "f1": "Step-by-step guidance",
+            "f2": "Easy forms",
+            "f3": "Visual instructions",
+            "f4": "Multilingual UI"
+        },
+        "auto": "Auto-selecting touch in",
+        "narration": "Please choose how you want to interact with SUVIDHA. You can speak your requests or use the touchscreen."
+    },
+    "home": {
+        "welcome": "Namaste! How can we help you today?",
+        "guest": "Guest Session",
+        "verified": "Verified",
+        "services": {
+            "electricity": {
+                "title": "Electricity Services",
+                "sub": "Bills • New Connection • Complaints"
+            },
+            "water": {
+                "title": "Water & Sanitation",
+                "sub": "Bills • Tanker • Quality Complaint"
+            },
+            "gas": {
+                "title": "Gas Distribution",
+                "sub": "Cylinder • New Connection • Safety"
+            },
+            "municipal": {
+                "title": "Municipal Services",
+                "sub": "Property Tax • Certificates • Waste"
+            },
+            "connections": {
+                "title": "New Connections",
+                "sub": "Apply for Electricity, Gas or Water"
+            },
+            "complaints": {
+                "title": "Complaints & Grievances",
+                "sub": "Report issues, Track status"
+            }
+        },
+        "quick": {
+            "billStatus": "Bill Status",
+            "trackRequest": "Track Request",
+            "downloadReceipt": "Download Receipt",
+            "govtSchemes": "Govt Schemes",
+            "queueToken": "Get Queue Token",
+            "login": "Login / My Account"
+        }
+    },
+    "auth": {
+        "title": "Access Your Account",
+        "subtitle": "Login to view all your bills, connections, and services",
+        "aadhaar": {
+            "title": "Aadhaar eKYC Login",
+            "badge": "Most Secure",
+            "desc": "Enter Aadhaar number → OTP on registered mobile → Full account access",
+            "cta": "Login with Aadhaar"
+        },
+        "mobile": {
+            "title": "Mobile Number + OTP",
+            "badge": "Quick",
+            "desc": "Enter mobile → receive OTP → access linked services",
+            "cta": "Login with Mobile"
+        },
+        "consumer": {
+            "title": "Consumer ID Login",
+            "badge": "Simple",
+            "desc": "Use your electricity/water/gas account number + Date of Birth",
+            "cta": "Login with Consumer ID"
+        },
+        "guest": "Continue as Guest",
+        "guestNote": "Guest access: Bill payment only | No account history"
+    },
+    "aadhaarAuth": {
+        "step1": "Enter Aadhaar",
+        "step2": "Verify OTP",
+        "step3": "Verified",
+        "consent": "I voluntarily consent to sharing my demographic data for identity verification as per DPDP Act 2023 and UIDAI guidelines. My data will not be stored beyond this session.",
+        "sendOtp": "SEND OTP",
+        "security": "Your Aadhaar is encrypted and never stored",
+        "otpSent": "OTP sent to",
+        "otpNote": "PROTOTYPE: Any 6-digit number will be accepted",
+        "resend": "Resend OTP",
+        "changeAadhaar": "Change Aadhaar Number",
+        "verifiedTitle": "Identity Verified",
+        "verifiedSub": "पहचान सत्यापित",
+        "digilocker": "DigiLocker: Linking...",
+        "digilockerDone": "5 documents available",
+        "continueIn": "Continuing to dashboard in"
+    },
+    "dashboard": {
+        "tabs": {
+            "overview": "Overview",
+            "bills": "Bills",
+            "connections": "Connections",
+            "documents": "Documents",
+            "complaints": "Complaints",
+            "schemes": "Schemes"
+        },
+        "logout": "Logout",
+        "stats": {
+            "connections": "Active Connections",
+            "bills": "Pending Bills",
+            "complaints": "Open Complaints"
+        }
+    },
+    "billPay": {
+        "title": "Bill Payment",
+        "subtitle": "No login needed — just enter your bill number",
+        "fetch": "FETCH BILL",
+        "payNow": "PAY NOW",
+        "viewFull": "View Full Bill",
+        "note": "PROTOTYPE: Mock bill generated. Actual BBPS integration in production would fetch real bills via NPCI Bharat Connect API.",
+        "tabs": {
+            "electricity": "Electricity",
+            "water": "Water",
+            "gas": "Gas",
+            "municipal": "Municipal",
+            "other": "Other"
+        }
+    },
+    "payment": {
+        "title": "Choose Payment Method",
+        "upi": {
+            "title": "UPI Payment",
+            "recommended": "Preferred by 67% users",
+            "qrExpiry": "QR expires in",
+            "simulate": "SIMULATE PAYMENT RECEIVED",
+            "simNote": "Prototype simulation button",
+            "manual": "Or enter UPI ID manually"
+        },
+        "card": {
+            "title": "Card Payment",
+            "paySecure": "Pay Securely",
+            "pin": "Enter PIN"
+        },
+        "cash": {
+            "title": "Cash Payment",
+            "instructions": "Insert cash into the cash acceptor slot on the right side",
+            "inserted": "Cash Inserted",
+            "change": "Change to be returned",
+            "confirm": "Cash Accepted — Confirm Payment"
+        }
+    },
+    "paymentSuccess": {
+        "title": "Payment Successful!",
+        "titleHi": "भुगतान सफल!",
+        "download": "Download Receipt (PDF)",
+        "home": "Return to Home",
+        "sms": "SMS confirmation sent to",
+        "email": "Email receipt sent (if registered)",
+        "autoLogout": "Session will end in 10s. Download your receipt now."
+    },
+    "newConnection": {
+        "title": "New Connection Application",
+        "steps": {
+            "s1": "Applicant Details",
+            "s2": "Property Details",
+            "s3": "Document Upload",
+            "s4": "Review & Submit"
+        },
+        "submit": "SUBMIT APPLICATION",
+        "declare": "I declare all information provided is true and correct. I consent to inspection of premises by authorized officials.",
+        "success": "Application submitted successfully!",
+        "ref": "Application Reference",
+        "expected": "Expected Processing: 15-20 working days"
+    },
+    "grievance": {
+        "title": "Register Complaint",
+        "titleHi": "शिकायत दर्ज करें",
+        "submit": "SUBMIT COMPLAINT",
+        "voice": "Voice to text",
+        "urgency": {
+            "normal": "Normal (5-7 days)",
+            "urgent": "Urgent (48 hrs)",
+            "emergency": "Emergency (4 hrs)"
+        },
+        "photo": "Add Photo Evidence",
+        "success": "Complaint registered successfully!",
+        "cpgrams": "This complaint is also registered with CPGRAMS (Central Public Grievance Redressal System)"
+    },
+    "status": {
+        "title": "Status Tracker",
+        "search": "Enter Complaint ID / Application Number / Transaction ID",
+        "searchBtn": "Search",
+        "steps": {
+            "submitted": "Submitted",
+            "received": "Received",
+            "assigned": "Assigned",
+            "inProgress": "In Progress",
+            "resolved": "Resolved"
+        }
+    },
+    "schemes": {
+        "title": "Government Schemes",
+        "titleHi": "सरकारी योजनाएं",
+        "search": "Search schemes",
+        "check": "Check Eligibility",
+        "apply": "Apply at Counter",
+        "applyOnline": "Apply Online",
+        "knowMore": "Know More",
+        "eligible": "You may be eligible!",
+        "notEligible": "You may not qualify currently",
+        "filters": {
+            "all": "All",
+            "agriculture": "Agriculture",
+            "health": "Health",
+            "housing": "Housing",
+            "employment": "Employment",
+            "education": "Education"
+        }
+    },
+    "queue": {
+        "title": "Queue Token",
+        "titleHi": "अपना नंबर लें",
+        "select": "Which service do you need at counter?",
+        "token": "YOUR TOKEN",
+        "counter": "Counter",
+        "service": "Service",
+        "ahead": "ahead",
+        "wait": "Est. Wait",
+        "sms": "SMS this token to my mobile",
+        "serving": "NOW SERVING"
+    },
+    "session": {
+        "warning": "Session will end in 30s. Tap anywhere to continue.",
+        "ended": "Session ended. Thank you for using SUVIDHA.",
+        "timer": "Session"
+    },
+    "footer": {
+        "helpline": "Helplines",
+        "version": "SUVIDHA v1.0 — PROTOTYPE 2026",
+        "powered": "Powered by Gemini 2.0"
+    },
+    "narrations": {
+        "home": "Welcome to SUVIDHA. You can pay bills, apply for new connections, file complaints, or check government schemes.",
+        "auth": "Please choose how you want to log in. Aadhaar is the most secure option.",
+        "billPay": "Enter your bill number to fetch and pay your bill. No login required.",
+        "payment": "Choose your payment method. UPI is recommended for quick payments.",
+        "dashboard": "Here you can see all your bills, connections, and documents in one place.",
+        "grievance": "You can file a complaint here. Select the category and describe your issue.",
+        "schemes": "Browse government schemes and check your eligibility.",
+        "queue": "Take a queue token for counter services. Your turn will be announced."
+    }
+}

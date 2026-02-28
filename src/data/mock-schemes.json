@@ -1,0 +1,298 @@
+[
+    {
+        "id": "scheme_1",
+        "name": "PM-KISAN",
+        "nameHi": "पीएम-किसान",
+        "ministry": "Ministry of Agriculture",
+        "category": "agriculture",
+        "gradient": "from-green-600 to-green-400",
+        "brief": "Direct income support of ₹6,000/year to small and marginal farmers in three installments.",
+        "eligibility": "Small & marginal farmers with cultivable landholding",
+        "questions": [
+            {
+                "q": "Do you own farmland?",
+                "qHi": "क्या आपके पास खेत की ज़मीन है?"
+            },
+            {
+                "q": "Is your annual income below ₹2 lakh?",
+                "qHi": "क्या आपकी सालाना आय ₹2 लाख से कम है?"
+            },
+            {
+                "q": "Are you registered as a farmer?",
+                "qHi": "क्या आप किसान के रूप में पंजीकृत हैं?"
+            }
+        ],
+        "url": "https://pmkisan.gov.in"
+    },
+    {
+        "id": "scheme_2",
+        "name": "Ayushman Bharat",
+        "nameHi": "आयुष्मान भारत",
+        "ministry": "Ministry of Health",
+        "category": "health",
+        "gradient": "from-blue-600 to-blue-400",
+        "brief": "Free health insurance cover of ₹5 lakh/year per family for secondary and tertiary hospitalization.",
+        "eligibility": "Deprived families as per SECC database",
+        "questions": [
+            {
+                "q": "Is your family income below poverty line?",
+                "qHi": "क्या आपके परिवार की आय गरीबी रेखा से नीचे है?"
+            },
+            {
+                "q": "Do you have a ration card?",
+                "qHi": "क्या आपके पास राशन कार्ड है?"
+            },
+            {
+                "q": "Are you enrolled in any government health scheme?",
+                "qHi": "क्या आप किसी सरकारी स्वास्थ्य योजना में नामांकित हैं?"
+            }
+        ],
+        "url": "https://pmjay.gov.in"
+    },
+    {
+        "id": "scheme_3",
+        "name": "PM Ujjwala Yojana",
+        "nameHi": "पीएम उज्ज्वला योजना",
+        "ministry": "Ministry of Petroleum",
+        "category": "health",
+        "gradient": "from-orange-600 to-orange-400",
+        "brief": "Free LPG connection and first refill for BPL women to promote clean cooking fuel.",
+        "eligibility": "Women from BPL households",
+        "questions": [
+            {
+                "q": "Are you a woman applicant?",
+                "qHi": "क्या आप महिला आवेदक हैं?"
+            },
+            {
+                "q": "Is your family below poverty line?",
+                "qHi": "क्या आपका परिवार गरीबी रेखा से नीचे है?"
+            },
+            {
+                "q": "Do you already have an LPG connection?",
+                "qHi": "क्या आपके पास पहले से LPG कनेक्शन है?"
+            }
+        ],
+        "url": "https://pmuy.gov.in"
+    },
+    {
+        "id": "scheme_4",
+        "name": "Jal Jeevan Mission",
+        "nameHi": "जल जीवन मिशन",
+        "ministry": "Ministry of Jal Shakti",
+        "category": "housing",
+        "gradient": "from-cyan-600 to-cyan-400",
+        "brief": "Clean tap water supply to every rural household through Functional Household Tap Connections.",
+        "eligibility": "All rural households without piped water",
+        "questions": [
+            {
+                "q": "Do you live in a rural area?",
+                "qHi": "क्या आप ग्रामीण क्षेत्र में रहते हैं?"
+            },
+            {
+                "q": "Do you have piped water connection?",
+                "qHi": "क्या आपके पास पाइप से पानी का कनेक्शन है?"
+            },
+            {
+                "q": "Is your village covered under the mission?",
+                "qHi": "क्या आपका गाँव इस मिशन में शामिल है?"
+            }
+        ],
+        "url": "https://jaljeevan.gov.in"
+    },
+    {
+        "id": "scheme_5",
+        "name": "PM Awas Yojana",
+        "nameHi": "पीएम आवास योजना",
+        "ministry": "Ministry of Housing",
+        "category": "housing",
+        "gradient": "from-purple-600 to-purple-400",
+        "brief": "Affordable housing for urban poor with interest subsidy on home loans up to ₹2.67 lakh.",
+        "eligibility": "EWS/LIG/MIG families without pucca house",
+        "questions": [
+            {
+                "q": "Do you already own a house?",
+                "qHi": "क्या आपके पास पहले से मकान है?"
+            },
+            {
+                "q": "Is your annual family income below ₹18 lakh?",
+                "qHi": "क्या आपके परिवार की सालाना आय ₹18 लाख से कम है?"
+            },
+            {
+                "q": "Have you availed any housing benefit before?",
+                "qHi": "क्या आपने पहले कोई आवास लाभ लिया है?"
+            }
+        ],
+        "url": "https://pmaymis.gov.in"
+    },
+    {
+        "id": "scheme_6",
+        "name": "MNREGA",
+        "nameHi": "मनरेगा",
+        "ministry": "Ministry of Rural Development",
+        "category": "employment",
+        "gradient": "from-amber-600 to-amber-400",
+        "brief": "Guaranteed 100 days of wage employment per year for every rural household willing to do manual work.",
+        "eligibility": "All rural households with adult members willing to do unskilled manual work",
+        "questions": [
+            {
+                "q": "Do you live in a rural area?",
+                "qHi": "क्या आप ग्रामीण क्षेत्र में रहते हैं?"
+            },
+            {
+                "q": "Are you willing to do manual work?",
+                "qHi": "क्या आप शारीरिक काम करने को तैयार हैं?"
+            },
+            {
+                "q": "Do you have a Job Card?",
+                "qHi": "क्या आपके पास जॉब कार्ड है?"
+            }
+        ],
+        "url": "https://nrega.nic.in"
+    },
+    {
+        "id": "scheme_7",
+        "name": "PM Mudra Yojana",
+        "nameHi": "पीएम मुद्रा योजना",
+        "ministry": "Ministry of Finance",
+        "category": "employment",
+        "gradient": "from-red-600 to-red-400",
+        "brief": "Micro loans up to ₹10 lakh for non-corporate small businesses and entrepreneurs.",
+        "eligibility": "Non-farm small/micro enterprises",
+        "questions": [
+            {
+                "q": "Do you have a small business?",
+                "qHi": "क्या आपका छोटा व्यापार है?"
+            },
+            {
+                "q": "Is your loan requirement under ₹10 lakh?",
+                "qHi": "क्या आपकी ऋण आवश्यकता ₹10 लाख से कम है?"
+            },
+            {
+                "q": "Is your business registered?",
+                "qHi": "क्या आपका व्यापार पंजीकृत है?"
+            }
+        ],
+        "url": "https://mudra.org.in"
+    },
+    {
+        "id": "scheme_8",
+        "name": "Sukanya Samridhi Yojana",
+        "nameHi": "सुकन्या समृद्धि योजना",
+        "ministry": "Ministry of Finance",
+        "category": "education",
+        "gradient": "from-pink-600 to-pink-400",
+        "brief": "Savings scheme for girl child with 8.2% interest rate and tax benefits under Section 80C.",
+        "eligibility": "Parents/guardians of girl child up to 10 years",
+        "questions": [
+            {
+                "q": "Do you have a daughter below 10 years?",
+                "qHi": "क्या आपकी 10 साल से कम उम्र की बेटी है?"
+            },
+            {
+                "q": "Do you have a savings bank account?",
+                "qHi": "क्या आपका बचत बैंक खाता है?"
+            },
+            {
+                "q": "Are you an Indian citizen?",
+                "qHi": "क्या आप भारतीय नागरिक हैं?"
+            }
+        ],
+        "url": "https://www.india.gov.in/sukanya-samriddhi-yojna"
+    },
+    {
+        "id": "scheme_9",
+        "name": "National Scholarship Portal",
+        "nameHi": "राष्ट्रीय छात्रवृत्ति पोर्टल",
+        "ministry": "Ministry of Education",
+        "category": "education",
+        "gradient": "from-indigo-600 to-indigo-400",
+        "brief": "Central scholarship schemes for students from pre-matric to post-graduate levels.",
+        "eligibility": "Students from economically weaker sections",
+        "questions": [
+            {
+                "q": "Are you currently a student?",
+                "qHi": "क्या आप वर्तमान में छात्र हैं?"
+            },
+            {
+                "q": "Is your family income below ₹2.5 lakh?",
+                "qHi": "क्या आपके परिवार की आय ₹2.5 लाख से कम है?"
+            },
+            {
+                "q": "Do you belong to SC/ST/OBC category?",
+                "qHi": "क्या आप SC/ST/OBC श्रेणी से हैं?"
+            }
+        ],
+        "url": "https://scholarships.gov.in"
+    },
+    {
+        "id": "scheme_10",
+        "name": "Stand Up India",
+        "nameHi": "स्टैंड अप इंडिया",
+        "ministry": "Ministry of Finance",
+        "category": "employment",
+        "gradient": "from-teal-600 to-teal-400",
+        "brief": "Loans between ₹10 lakh to ₹1 crore for SC/ST and women entrepreneurs for greenfield enterprises.",
+        "eligibility": "SC/ST and women entrepreneurs above 18 years",
+        "questions": [
+            {
+                "q": "Do you belong to SC/ST or are you a woman?",
+                "qHi": "क्या आप SC/ST से हैं या महिला हैं?"
+            },
+            {
+                "q": "Is this a new enterprise?",
+                "qHi": "क्या यह नया उद्यम है?"
+            },
+            {
+                "q": "Are you above 18 years?",
+                "qHi": "क्या आपकी उम्र 18 साल से ऊपर है?"
+            }
+        ],
+        "url": "https://standupmitra.in"
+    },
+    {
+        "id": "scheme_11",
+        "name": "Digital India",
+        "nameHi": "डिजिटल इंडिया",
+        "ministry": "MeitY",
+        "category": "employment",
+        "gradient": "from-blue-700 to-blue-500",
+        "brief": "Transforming India into a digitally empowered society with broadband and digital literacy programs.",
+        "eligibility": "All Indian citizens",
+        "questions": [
+            {
+                "q": "Are you an Indian citizen?",
+                "qHi": "क्या आप भारतीय नागरिक हैं?"
+            },
+            {
+                "q": "Do you need digital literacy training?",
+                "qHi": "क्या आपको डिजिटल साक्षरता प्रशिक्षण चाहिए?"
+            }
+        ],
+        "url": "https://digitalindia.gov.in"
+    },
+    {
+        "id": "scheme_12",
+        "name": "Startup India",
+        "nameHi": "स्टार्टअप इंडिया",
+        "ministry": "DPIIT",
+        "category": "employment",
+        "gradient": "from-yellow-600 to-yellow-400",
+        "brief": "Tax exemptions, funding support, and simplified regulations for recognized startups in India.",
+        "eligibility": "Startups less than 10 years old with turnover under ₹100 crore",
+        "questions": [
+            {
+                "q": "Is your startup less than 10 years old?",
+                "qHi": "क्या आपका स्टार्टअप 10 साल से कम पुराना है?"
+            },
+            {
+                "q": "Is turnover under ₹100 crore?",
+                "qHi": "क्या टर्नओवर ₹100 करोड़ से कम है?"
+            },
+            {
+                "q": "Is the startup a private limited or LLP?",
+                "qHi": "क्या स्टार्टअप प्राइवेट लिमिटेड या LLP है?"
+            }
+        ],
+        "url": "https://startupindia.gov.in"
+    }
+]

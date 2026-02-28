@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --base-font-size: 18px;
+  --navy: #1B3A6B;
+  --saffron: #FF6B00;
+  --india-green: #138808;
+  --surface: #F5F7FA;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: var(--base-font-size);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans', 'Inter', system-ui, sans-serif;
+  color: #1A1A2E;
+  background: #FFFFFF;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Font size levels */
+body.font-large { --base-font-size: 22px; }
+body.font-xl { --base-font-size: 26px; }
+
+/* High contrast mode */
+body.high-contrast {
+  background: #000000 !important;
+  color: #FFFFFF !important;
+}
+body.high-contrast .bg-white,
+body.high-contrast .bg-surface {
+  background: #000000 !important;
+  color: #FFFFFF !important;
+}
+body.high-contrast .text-text-primary,
+body.high-contrast .text-text-secondary {
+  color: #FFFFFF !important;
+}
+body.high-contrast a,
+body.high-contrast button {
+  color: #FFD700 !important;
+  border-color: #FFD700 !important;
+}
+body.high-contrast .bg-navy,
+body.high-contrast .bg-navy-500 {
+  background: #000066 !important;
+}
+
+/* Tricolor bar */
+.tricolor-bar {
+  height: 3px;
+  background: linear-gradient(to right, #FF6B00 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #138808 66.66%);
+}
+
+/* Ashoka Chakra watermark */
+.chakra-watermark {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Glassmorphism cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+}
+
+/* Marquee animation */
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee-text {
+  display: inline-block;
+  animation: marquee 40s linear infinite;
+}
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Touch ripple effect */
+.touch-ripple {
+  position: relative;
+  overflow: hidden;
+}
+.touch-ripple::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.4s, height 0.4s, opacity 0.4s;
+  opacity: 0;
+}
+.touch-ripple:active::after {
+  width: 300px;
+  height: 300px;
+  opacity: 1;
+  transition: 0s;
+}
+
+/* Kiosk button base */
+.kiosk-btn {
+  min-height: 60px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  touch-action: manipulation;
+}
+.kiosk-btn:active {
+  transform: scale(0.97);
+}
+
+.kiosk-btn-primary {
+  background: #FF6B00;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+}
+.kiosk-btn-primary:hover {
+  box-shadow: 0 6px 20px rgba(255, 107, 0, 0.4);
+}
+
+.kiosk-btn-navy {
+  background: #1B3A6B;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(27, 58, 107, 0.3);
+}
+
+.kiosk-btn-outline {
+  background: transparent;
+  color: #1B3A6B;
+  border: 2px solid #1B3A6B;
+}
+
+/* Kiosk card */
+.kiosk-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+.kiosk-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Numeric keypad */
+.keypad-key {
+  width: 90px;
+  height: 70px;
+  border-radius: 16px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: white;
+  border: 2px solid #E5E7EB;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.1s, box-shadow 0.1s;
+  touch-action: manipulation;
+  user-select: none;
+}
+.keypad-key:active {
+  transform: scale(0.95);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* OTP Input boxes */
+.otp-box {
+  width: 70px;
+  height: 70px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border: 2px solid #D1D5DB;
+  border-radius: 12px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.otp-box:focus {
+  border-color: #1B3A6B;
+  box-shadow: 0 0 0 3px rgba(27, 58, 107, 0.1);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a1a1a1; }
+
+/* Breathing glow for touch-to-start text */
+.breathing-glow {
+  animation: breathingGlow 2s ease-in-out infinite;
+}
+@keyframes breathingGlow {
+  0%, 100% { opacity: 0.7; text-shadow: 0 0 10px rgba(255, 107, 0, 0.3); }
+  50% { opacity: 1; text-shadow: 0 0 20px rgba(255, 107, 0, 0.6), 0 0 40px rgba(255, 107, 0, 0.3); }
+}
+
+/* Status pipeline */
+.status-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.status-step-active {
+  color: #FF6B00;
+  font-weight: 700;
+}
+.status-step-done {
+  color: #138808;
+}
+.status-step-pending {
+  color: #9CA3AF;
+}
+
+/* reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* News ticker */
+.news-ticker {
+  background: linear-gradient(to right, #1B3A6B, #2563EB);
+  color: white;
+  padding: 8px 0;
+  overflow: hidden;
+}
+.news-ticker-text {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 35s linear infinite;
+}
+
+/* Print styles for receipt */
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; }
+}

@@ -1,0 +1,192 @@
+[
+    {
+        "id": "SUVIDHA-CMP-202601-04432",
+        "category": "No Power / Supply Outage",
+        "categoryColor": "red",
+        "subject": "Complete power outage in Zone 4 since morning",
+        "description": "There has been no electricity supply in our area since 6 AM today. Multiple families are affected.",
+        "location": "Andheri West, Zone 4, Mumbai",
+        "urgency": "urgent",
+        "priority": "HIGH",
+        "status": "inProgress",
+        "steps": [
+            {
+                "name": "Submitted",
+                "done": true,
+                "date": "2026-02-28T14:32:00"
+            },
+            {
+                "name": "Received",
+                "done": true,
+                "date": "2026-02-28T14:35:00"
+            },
+            {
+                "name": "Assigned",
+                "done": true,
+                "date": "2026-02-28T15:10:00"
+            },
+            {
+                "name": "In Progress",
+                "done": true,
+                "date": "2026-02-28T16:00:00"
+            },
+            {
+                "name": "Resolved",
+                "done": false
+            }
+        ],
+        "officer": "Officer K***a (ID: OFF-234)",
+        "expectedResolution": "2026-03-01"
+    },
+    {
+        "id": "SUVIDHA-CMP-202601-04387",
+        "category": "Billing Dispute",
+        "categoryColor": "orange",
+        "subject": "Excessive bill amount - wrong meter reading",
+        "description": "My electricity bill for December shows 890 units but actual consumption is around 300 units.",
+        "location": "Bandra East, Mumbai",
+        "urgency": "normal",
+        "priority": "MEDIUM",
+        "status": "assigned",
+        "steps": [
+            {
+                "name": "Submitted",
+                "done": true,
+                "date": "2026-02-25T10:00:00"
+            },
+            {
+                "name": "Received",
+                "done": true,
+                "date": "2026-02-25T10:05:00"
+            },
+            {
+                "name": "Assigned",
+                "done": true,
+                "date": "2026-02-26T09:30:00"
+            },
+            {
+                "name": "In Progress",
+                "done": false
+            },
+            {
+                "name": "Resolved",
+                "done": false
+            }
+        ],
+        "officer": "Officer S***h (ID: OFF-156)",
+        "expectedResolution": "2026-03-05"
+    },
+    {
+        "id": "SUVIDHA-CMP-202602-05102",
+        "category": "Water Quality",
+        "categoryColor": "blue",
+        "subject": "Contaminated water supply - brown colored water",
+        "description": "The water coming from taps has brown color and foul smell since last 2 days.",
+        "location": "Dadar, Mumbai",
+        "urgency": "emergency",
+        "priority": "HIGH",
+        "status": "received",
+        "steps": [
+            {
+                "name": "Submitted",
+                "done": true,
+                "date": "2026-02-27T08:00:00"
+            },
+            {
+                "name": "Received",
+                "done": true,
+                "date": "2026-02-27T08:10:00"
+            },
+            {
+                "name": "Assigned",
+                "done": false
+            },
+            {
+                "name": "In Progress",
+                "done": false
+            },
+            {
+                "name": "Resolved",
+                "done": false
+            }
+        ],
+        "officer": "Pending Assignment",
+        "expectedResolution": "2026-02-28"
+    },
+    {
+        "id": "SUVIDHA-CMP-202602-05098",
+        "category": "Street Light",
+        "categoryColor": "gray",
+        "subject": "Multiple street lights not working on main road",
+        "description": "5 street lights on SV Road near station are not working, creating safety concerns at night.",
+        "location": "Malad West, Mumbai",
+        "urgency": "normal",
+        "priority": "MEDIUM",
+        "status": "submitted",
+        "steps": [
+            {
+                "name": "Submitted",
+                "done": true,
+                "date": "2026-02-28T11:00:00"
+            },
+            {
+                "name": "Received",
+                "done": false
+            },
+            {
+                "name": "Assigned",
+                "done": false
+            },
+            {
+                "name": "In Progress",
+                "done": false
+            },
+            {
+                "name": "Resolved",
+                "done": false
+            }
+        ],
+        "officer": "Pending",
+        "expectedResolution": "2026-03-10"
+    },
+    {
+        "id": "SUVIDHA-CMP-202601-04201",
+        "category": "Road / Drainage",
+        "categoryColor": "brown",
+        "subject": "Large pothole on highway causing accidents",
+        "description": "A deep pothole has formed near the highway junction. Two accidents have occurred this week.",
+        "location": "Goregaon East, Mumbai",
+        "urgency": "urgent",
+        "priority": "HIGH",
+        "status": "resolved",
+        "steps": [
+            {
+                "name": "Submitted",
+                "done": true,
+                "date": "2026-02-20T09:00:00"
+            },
+            {
+                "name": "Received",
+                "done": true,
+                "date": "2026-02-20T09:15:00"
+            },
+            {
+                "name": "Assigned",
+                "done": true,
+                "date": "2026-02-20T11:00:00"
+            },
+            {
+                "name": "In Progress",
+                "done": true,
+                "date": "2026-02-21T08:00:00"
+            },
+            {
+                "name": "Resolved",
+                "done": true,
+                "date": "2026-02-23T17:00:00"
+            }
+        ],
+        "officer": "Officer P***l (ID: OFF-089)",
+        "expectedResolution": "2026-02-23"
+    }
+]

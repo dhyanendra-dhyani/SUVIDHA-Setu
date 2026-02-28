@@ -1,0 +1,1797 @@
+[
+    {
+        "id": "elec_bill",
+        "question": "bijli bill kaise bhare",
+        "keywords": [
+            "bijli",
+            "bill",
+            "electricity",
+            "bhare",
+            "payment"
+        ],
+        "variants": [
+            "electricity bill pay",
+            "light ka bill"
+        ],
+        "answer": {
+            "hi": "बिल भुगतान के लिए होम पेज पर 'बिजली सेवाएं' चुनें या सीधे 'बिल भुगतान' पर जाएं। अपना कंज्यूमर नंबर डालें।",
+            "en": "Go to 'Electricity Services' on home page or directly to 'Bill Payment'. Enter your consumer number."
+        },
+        "navigateTo": "/bill-pay-guest"
+    },
+    {
+        "id": "elec_consumer",
+        "question": "consumer number kahan milega",
+        "keywords": [
+            "consumer",
+            "number",
+            "kahan",
+            "find"
+        ],
+        "variants": [
+            "account number kahan hai",
+            "bill pe number"
+        ],
+        "answer": {
+            "hi": "कंज्यूमर नंबर आपके बिजली बिल के ऊपरी हिस्से में होता है। यह 8-12 अंकों का होता है।",
+            "en": "Consumer number is on the top of your electricity bill. It is 8-12 digits long."
+        }
+    },
+    {
+        "id": "elec_outage",
+        "question": "power cut complaint kaise karein",
+        "keywords": [
+            "power",
+            "cut",
+            "complaint",
+            "outage",
+            "bijli",
+            "nahi"
+        ],
+        "variants": [
+            "bijli nahi aa rahi",
+            "light gayi hai"
+        ],
+        "answer": {
+            "hi": "बिजली कटौती की शिकायत के लिए 'शिकायत' सेक्शन में जाएं और 'No Power' चुनें। हेल्पलाइन: 1912",
+            "en": "Go to 'Complaints' section and select 'No Power/Supply Outage'. Helpline: 1912"
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "elec_meter",
+        "question": "meter reading kaise submit karein",
+        "keywords": [
+            "meter",
+            "reading",
+            "submit",
+            "self"
+        ],
+        "variants": [
+            "meter ka reading dena hai",
+            "self meter reading"
+        ],
+        "answer": {
+            "hi": "मीटर रीडिंग सबमिट करने के लिए अपने डैशबोर्ड में 'कनेक्शन' टैब पर जाएं।",
+            "en": "Go to 'Connections' tab in your dashboard to submit meter reading."
+        },
+        "navigateTo": "/dashboard"
+    },
+    {
+        "id": "elec_new",
+        "question": "naya bijli connection chahiye",
+        "keywords": [
+            "new",
+            "connection",
+            "electricity",
+            "naya",
+            "bijli"
+        ],
+        "variants": [
+            "bijli ka naya connection",
+            "new electricity"
+        ],
+        "answer": {
+            "hi": "नया बिजली कनेक्शन के लिए 'नया कनेक्शन' पर जाएं। आधार, एड्रेस प्रूफ और प्रॉपर्टी डॉक्यूमेंट चाहिए।",
+            "en": "Go to 'New Connections'. You need Aadhaar, address proof and property document."
+        },
+        "navigateTo": "/new-connection"
+    },
+    {
+        "id": "elec_load",
+        "question": "load extension kaise karein",
+        "keywords": [
+            "load",
+            "extension",
+            "increase",
+            "badhana"
+        ],
+        "variants": [
+            "load badhwana hai",
+            "sanctioned load increase"
+        ],
+        "answer": {
+            "hi": "लोड बढ़ाने के लिए अपने डैशबोर्ड में कनेक्शन सेक्शन से अप्लाई करें।",
+            "en": "Apply for load extension from Connections section in your dashboard."
+        },
+        "navigateTo": "/dashboard"
+    },
+    {
+        "id": "elec_dispute",
+        "question": "bill dispute kaise karein",
+        "keywords": [
+            "dispute",
+            "wrong",
+            "bill",
+            "galat"
+        ],
+        "variants": [
+            "bill galat hai",
+            "wrong bill amount"
+        ],
+        "answer": {
+            "hi": "बिल विवाद के लिए 'शिकायत' में 'Billing Dispute' चुनें। पुराना बिल और मीटर फोटो रखें।",
+            "en": "Select 'Billing Dispute' in Complaints. Keep old bill and meter photo ready."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "elec_duplicate",
+        "question": "duplicate bill chahiye",
+        "keywords": [
+            "duplicate",
+            "bill",
+            "copy",
+            "doosra"
+        ],
+        "variants": [
+            "bill ki copy",
+            "doosra bill chahiye"
+        ],
+        "answer": {
+            "hi": "डुप्लिकेट बिल डैशबोर्ड के 'बिल' टैब से डाउनलोड कर सकते हैं।",
+            "en": "Download duplicate bill from 'Bills' tab in your dashboard."
+        },
+        "navigateTo": "/dashboard"
+    },
+    {
+        "id": "elec_tariff",
+        "question": "bijli ka rate kya hai",
+        "keywords": [
+            "tariff",
+            "rate",
+            "price",
+            "dar"
+        ],
+        "variants": [
+            "bijli kitne ki hai",
+            "unit rate"
+        ],
+        "answer": {
+            "hi": "टैरिफ रेट आपके कनेक्शन टाइप पर निर्भर करता है। डैशबोर्ड में 'View Tariff' देखें।",
+            "en": "Tariff depends on your connection type. Check 'View Tariff' in dashboard."
+        }
+    },
+    {
+        "id": "elec_helpline",
+        "question": "bijli helpline number",
+        "keywords": [
+            "helpline",
+            "emergency",
+            "phone",
+            "number",
+            "1912"
+        ],
+        "variants": [
+            "bijli ka helpline",
+            "emergency number"
+        ],
+        "answer": {
+            "hi": "बिजली हेल्पलाइन: 1912 (24x7)। आप SUVIDHA किओस्क से भी शिकायत दर्ज कर सकते हैं।",
+            "en": "Electricity helpline: 1912 (24x7). You can also file complaints from SUVIDHA kiosk."
+        }
+    },
+    {
+        "id": "water_bill",
+        "question": "paani ka bill kaise bhare",
+        "keywords": [
+            "paani",
+            "water",
+            "bill",
+            "bhare"
+        ],
+        "variants": [
+            "water bill payment",
+            "paani ka bill"
+        ],
+        "answer": {
+            "hi": "पानी का बिल भरने के लिए 'बिल भुगतान' जाएं, 'पानी' टैब चुनें और अकाउंट नंबर डालें।",
+            "en": "Go to 'Bill Payment', select 'Water' tab and enter your account number."
+        },
+        "navigateTo": "/bill-pay-guest"
+    },
+    {
+        "id": "water_new",
+        "question": "naya paani connection",
+        "keywords": [
+            "water",
+            "new",
+            "connection",
+            "paani",
+            "naya"
+        ],
+        "variants": [
+            "water connection apply",
+            "paani ka connection"
+        ],
+        "answer": {
+            "hi": "नया पानी कनेक्शन के लिए 'नया कनेक्शन' पर जाएं और 'Water' चुनें।",
+            "en": "Go to 'New Connections' and select 'Water'."
+        },
+        "navigateTo": "/new-connection"
+    },
+    {
+        "id": "water_quality",
+        "question": "paani kharab aa raha hai",
+        "keywords": [
+            "water",
+            "quality",
+            "dirty",
+            "kharab",
+            "contamination"
+        ],
+        "variants": [
+            "paani gandha hai",
+            "dirty water complaint"
+        ],
+        "answer": {
+            "hi": "पानी की गुणवत्ता शिकायत के लिए 'शिकायत' में 'Water Quality' चुनें। हेल्पलाइन: 1800-11-4477",
+            "en": "Select 'Water Quality' in Complaints. Helpline: 1800-11-4477"
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "water_tanker",
+        "question": "tanker mangwana hai",
+        "keywords": [
+            "tanker",
+            "water",
+            "supply",
+            "mangwana"
+        ],
+        "variants": [
+            "tanker chahiye",
+            "water tanker book"
+        ],
+        "answer": {
+            "hi": "टैंकर रिक्वेस्ट के लिए 'पानी सेवाएं' में जाएं या हेल्पलाइन 1800-11-4477 पर कॉल करें।",
+            "en": "Go to 'Water Services' or call helpline 1800-11-4477 for tanker request."
+        }
+    },
+    {
+        "id": "water_leak",
+        "question": "pipe se paani leak ho raha",
+        "keywords": [
+            "pipe",
+            "leak",
+            "leakage",
+            "toot"
+        ],
+        "variants": [
+            "pipe leakage",
+            "pipe toot gaya"
+        ],
+        "answer": {
+            "hi": "पाइप लीकेज की शिकायत तुरंत दर्ज करें। 'शिकायत' में Emergency चुनें।",
+            "en": "File pipe leakage complaint immediately. Select Emergency in Complaints."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "water_meter",
+        "question": "paani meter kharab hai",
+        "keywords": [
+            "water",
+            "meter",
+            "fault",
+            "kharab"
+        ],
+        "variants": [
+            "meter nahi chal raha",
+            "meter problem"
+        ],
+        "answer": {
+            "hi": "मीटर खराब है तो 'शिकायत' में 'Meter Fault' चुनें। निरीक्षण के लिए आवेदन करें।",
+            "en": "Select 'Meter Fault' in Complaints for meter issues."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "water_correction",
+        "question": "paani bill correction",
+        "keywords": [
+            "water",
+            "bill",
+            "correction",
+            "sudhar"
+        ],
+        "variants": [
+            "bill me galti hai",
+            "water bill wrong"
+        ],
+        "answer": {
+            "hi": "बिल सुधार के लिए 'शिकायत' में 'Billing Dispute' चुनें।",
+            "en": "Select 'Billing Dispute' in Complaints for bill correction."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "water_transfer",
+        "question": "paani account transfer",
+        "keywords": [
+            "water",
+            "account",
+            "transfer",
+            "naam"
+        ],
+        "variants": [
+            "naam badalna hai",
+            "ownership change"
+        ],
+        "answer": {
+            "hi": "अकाउंट ट्रांसफर के लिए डैशबोर्ड में 'Apply Name Change' चुनें।",
+            "en": "Select 'Apply Name Change' in dashboard for account transfer."
+        },
+        "navigateTo": "/dashboard"
+    },
+    {
+        "id": "water_charges",
+        "question": "paani ka charge kitna hai",
+        "keywords": [
+            "water",
+            "charge",
+            "rate",
+            "kitna"
+        ],
+        "variants": [
+            "paani rate",
+            "water tariff"
+        ],
+        "answer": {
+            "hi": "पानी का चार्ज आपके उपयोग और क्षेत्र पर निर्भर करता है। डैशबोर्ड में टैरिफ देखें।",
+            "en": "Water charges depend on usage and area. Check tariff in dashboard."
+        }
+    },
+    {
+        "id": "water_helpline",
+        "question": "paani helpline number",
+        "keywords": [
+            "water",
+            "helpline",
+            "phone",
+            "1800"
+        ],
+        "variants": [
+            "paani ka helpline",
+            "jal board number"
+        ],
+        "answer": {
+            "hi": "पानी हेल्पलाइन: 1800-11-4477 (टोल फ्री, 24x7)",
+            "en": "Water helpline: 1800-11-4477 (Toll free, 24x7)"
+        }
+    },
+    {
+        "id": "gas_cylinder",
+        "question": "cylinder booking kaise karein",
+        "keywords": [
+            "cylinder",
+            "booking",
+            "gas",
+            "book"
+        ],
+        "variants": [
+            "gas cylinder chahiye",
+            "refill booking"
+        ],
+        "answer": {
+            "hi": "सिलेंडर बुकिंग के लिए 'गैस सेवाएं' में जाएं। ऑनलाइन या फोन से बुक करें।",
+            "en": "Go to 'Gas Services' for cylinder booking. Book online or by phone."
+        }
+    },
+    {
+        "id": "gas_new",
+        "question": "naya gas connection chahiye",
+        "keywords": [
+            "gas",
+            "new",
+            "connection",
+            "naya"
+        ],
+        "variants": [
+            "LPG connection apply",
+            "gas lena hai"
+        ],
+        "answer": {
+            "hi": "नया गैस कनेक्शन के लिए 'नया कनेक्शन' में 'Gas' चुनें। आधार और एड्रेस प्रूफ चाहिए।",
+            "en": "Select 'Gas' in 'New Connections'. Need Aadhaar and address proof."
+        },
+        "navigateTo": "/new-connection"
+    },
+    {
+        "id": "gas_regulator",
+        "question": "regulator change karna hai",
+        "keywords": [
+            "regulator",
+            "change",
+            "repair",
+            "badalna"
+        ],
+        "variants": [
+            "gas regulator kharab",
+            "regulator replace"
+        ],
+        "answer": {
+            "hi": "रेगुलेटर बदलने के लिए अपने गैस वितरक से संपर्क करें या शिकायत दर्ज करें।",
+            "en": "Contact your gas distributor or file a complaint for regulator change."
+        }
+    },
+    {
+        "id": "gas_leak",
+        "question": "gas leak ho rahi hai",
+        "keywords": [
+            "gas",
+            "leak",
+            "emergency",
+            "khatre"
+        ],
+        "variants": [
+            "gas smell aa rahi",
+            "gas leakage"
+        ],
+        "answer": {
+            "hi": "⚠️ गैस लीक इमरजेंसी! तुरंत 1906 पर कॉल करें। खिड़कियां खोलें, बिजली न छुएं।",
+            "en": "⚠️ Gas leak emergency! Call 1906 immediately. Open windows, don't touch switches."
+        }
+    },
+    {
+        "id": "gas_subsidy",
+        "question": "gas subsidy status check",
+        "keywords": [
+            "gas",
+            "subsidy",
+            "status",
+            "check",
+            "paisa"
+        ],
+        "variants": [
+            "subsidy aaya kya",
+            "LPG subsidy"
+        ],
+        "answer": {
+            "hi": "गैस सब्सिडी स्टेटस अपने बैंक अकाउंट या MyLPG.in पर चेक करें।",
+            "en": "Check gas subsidy status on your bank account or MyLPG.in"
+        }
+    },
+    {
+        "id": "gas_kyc",
+        "question": "gas KYC update karna hai",
+        "keywords": [
+            "gas",
+            "kyc",
+            "update",
+            "aadhar"
+        ],
+        "variants": [
+            "KYC pending hai",
+            "aadhaar link gas"
+        ],
+        "answer": {
+            "hi": "गैस KYC अपडेट के लिए आधार और बैंक डिटेल्स लेकर गैस एजेंसी जाएं।",
+            "en": "Visit gas agency with Aadhaar and bank details for KYC update."
+        }
+    },
+    {
+        "id": "gas_distributor",
+        "question": "gas distributor change karna hai",
+        "keywords": [
+            "gas",
+            "distributor",
+            "change",
+            "agency"
+        ],
+        "variants": [
+            "agency badalni hai",
+            "transfer gas"
+        ],
+        "answer": {
+            "hi": "डिस्ट्रीब्यूटर बदलने के लिए नजदीकी गैस एजेंसी में पोर्टेबिलिटी फॉर्म भरें।",
+            "en": "Fill portability form at nearest gas agency to change distributor."
+        }
+    },
+    {
+        "id": "gas_refund",
+        "question": "gas refund kaise milega",
+        "keywords": [
+            "gas",
+            "refund",
+            "security",
+            "deposit"
+        ],
+        "variants": [
+            "paisa wapas chahiye",
+            "security deposit refund"
+        ],
+        "answer": {
+            "hi": "गैस सिक्योरिटी डिपॉजिट रिफंड के लिए सरेंडर फॉर्म भरें।",
+            "en": "Fill surrender form for gas security deposit refund."
+        }
+    },
+    {
+        "id": "gas_safety",
+        "question": "gas safety tips",
+        "keywords": [
+            "gas",
+            "safety",
+            "tips",
+            "suraksha"
+        ],
+        "variants": [
+            "gas safe use",
+            "LPG precautions"
+        ],
+        "answer": {
+            "hi": "गैस सुरक्षा: रेगुलेटर बंद रखें, पाइप चेक करें, लीक पर 1906 कॉल करें।",
+            "en": "Gas safety: Keep regulator off when not in use, check pipe, call 1906 for leaks."
+        }
+    },
+    {
+        "id": "gas_helpline",
+        "question": "gas helpline number",
+        "keywords": [
+            "gas",
+            "helpline",
+            "1906",
+            "emergency"
+        ],
+        "variants": [
+            "gas emergency number",
+            "LPG helpline"
+        ],
+        "answer": {
+            "hi": "गैस इमरजेंसी हेल्पलाइन: 1906 (24x7)",
+            "en": "Gas emergency helpline: 1906 (24x7)"
+        }
+    },
+    {
+        "id": "muni_tax",
+        "question": "property tax kaise bhare",
+        "keywords": [
+            "property",
+            "tax",
+            "municipal",
+            "bhare"
+        ],
+        "variants": [
+            "house tax payment",
+            "sampatti kar"
+        ],
+        "answer": {
+            "hi": "प्रॉपर्टी टैक्स भरने के लिए 'नगरपालिका सेवाएं' में जाएं।",
+            "en": "Go to 'Municipal Services' to pay property tax."
+        }
+    },
+    {
+        "id": "muni_garbage",
+        "question": "garbage collection complaint",
+        "keywords": [
+            "garbage",
+            "kachra",
+            "waste",
+            "collection"
+        ],
+        "variants": [
+            "kachra nahi utha rahe",
+            "garbage not collected"
+        ],
+        "answer": {
+            "hi": "कचरा संग्रहण शिकायत के लिए 'शिकायत' में 'Municipal Issue' चुनें।",
+            "en": "Select 'Municipal Issue' in Complaints for garbage collection issues."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "muni_road",
+        "question": "road repair complaint",
+        "keywords": [
+            "road",
+            "repair",
+            "pothole",
+            "sadak"
+        ],
+        "variants": [
+            "sadak kharab hai",
+            "road me gadda"
+        ],
+        "answer": {
+            "hi": "सड़क मरम्मत के लिए 'शिकायत' में 'Road/Drainage' चुनें।",
+            "en": "Select 'Road/Drainage' in Complaints for road repair."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "muni_birth",
+        "question": "birth certificate kaise banaye",
+        "keywords": [
+            "birth",
+            "certificate",
+            "janam",
+            "praman"
+        ],
+        "variants": [
+            "janam praman patra",
+            "birth certificate apply"
+        ],
+        "answer": {
+            "hi": "जन्म प्रमाण पत्र के लिए नजदीकी नगरपालिका कार्यालय या ऑनलाइन पोर्टल पर आवेदन करें।",
+            "en": "Apply at nearest municipal office or online portal for birth certificate."
+        }
+    },
+    {
+        "id": "muni_death",
+        "question": "death certificate apply",
+        "keywords": [
+            "death",
+            "certificate",
+            "mrityu",
+            "praman"
+        ],
+        "variants": [
+            "mrityu praman patra",
+            "death certificate kaise"
+        ],
+        "answer": {
+            "hi": "मृत्यु प्रमाण पत्र के लिए 21 दिन के अंदर नगरपालिका में आवेदन करें।",
+            "en": "Apply at municipality within 21 days for death certificate."
+        }
+    },
+    {
+        "id": "muni_trade",
+        "question": "trade license kaise le",
+        "keywords": [
+            "trade",
+            "license",
+            "vyapar",
+            "dukaan"
+        ],
+        "variants": [
+            "dukaan ka license",
+            "shop license"
+        ],
+        "answer": {
+            "hi": "ट्रेड लाइसेंस के लिए नगरपालिका में आवेदन करें। आधार, एड्रेस और फोटो चाहिए।",
+            "en": "Apply at municipality for trade license. Need Aadhaar, address and photo."
+        }
+    },
+    {
+        "id": "muni_building",
+        "question": "building plan approval",
+        "keywords": [
+            "building",
+            "plan",
+            "approval",
+            "nirmaan"
+        ],
+        "variants": [
+            "makan banane ki permission",
+            "construction approval"
+        ],
+        "answer": {
+            "hi": "बिल्डिंग प्लन अप्रूवल के लिए नगरपालिका के टाउन प्लानिंग विभाग में आवेदन करें।",
+            "en": "Apply at municipal Town Planning department for building plan approval."
+        }
+    },
+    {
+        "id": "muni_water_tax",
+        "question": "water tax kaise bhare",
+        "keywords": [
+            "water",
+            "tax",
+            "jal",
+            "kar"
+        ],
+        "variants": [
+            "jal kar",
+            "water tax payment"
+        ],
+        "answer": {
+            "hi": "वॉटर टैक्स नगरपालिका कार्यालय या ऑनलाइन भरें।",
+            "en": "Pay water tax at municipal office or online."
+        }
+    },
+    {
+        "id": "muni_drain",
+        "question": "drainage problem complaint",
+        "keywords": [
+            "drainage",
+            "nala",
+            "sewage",
+            "problem"
+        ],
+        "variants": [
+            "nala band hai",
+            "sewage overflow"
+        ],
+        "answer": {
+            "hi": "नाला/सीवेज शिकायत के लिए 'शिकायत' में 'Road/Drainage' चुनें।",
+            "en": "Select 'Road/Drainage' in Complaints for drainage issues."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "muni_encroach",
+        "question": "encroachment complaint",
+        "keywords": [
+            "encroachment",
+            "kabza",
+            "illegal"
+        ],
+        "variants": [
+            "illegal kabza",
+            "footpath pe dukaan"
+        ],
+        "answer": {
+            "hi": "अतिक्रमण शिकायत 'शिकायत' में 'Municipal Issue' चुनकर दर्ज करें।",
+            "en": "File encroachment complaint by selecting 'Municipal Issue' in Complaints."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "auth_aadhaar",
+        "question": "aadhaar login kaise karein",
+        "keywords": [
+            "aadhaar",
+            "login",
+            "kaise"
+        ],
+        "variants": [
+            "aadhaar se kaise login",
+            "aadhaar authentication"
+        ],
+        "answer": {
+            "hi": "आधार लॉगिन: 'Login' बटन दबाएं → आधार चुनें → 12 अंक डालें → OTP वेरिफाई करें।",
+            "en": "Aadhaar login: Press 'Login' → Select Aadhaar → Enter 12 digits → Verify OTP."
+        },
+        "navigateTo": "/auth/aadhaar"
+    },
+    {
+        "id": "auth_otp_fail",
+        "question": "OTP nahi aaya",
+        "keywords": [
+            "otp",
+            "nahi",
+            "aaya",
+            "receive"
+        ],
+        "variants": [
+            "OTP not received",
+            "message nahi aaya"
+        ],
+        "answer": {
+            "hi": "OTP न आने पर 30 सेकंड बाद 'Resend OTP' दबाएं। मोबाइल नेटवर्क चेक करें।",
+            "en": "Press 'Resend OTP' after 30 seconds if OTP not received. Check mobile network."
+        }
+    },
+    {
+        "id": "auth_no_mobile",
+        "question": "mobile number nahi hai",
+        "keywords": [
+            "mobile",
+            "nahi",
+            "number",
+            "phone"
+        ],
+        "variants": [
+            "phone nahi hai",
+            "bina mobile login"
+        ],
+        "answer": {
+            "hi": "बिना मोबाइल के, Consumer ID लॉगिन ट्राय करें या काउंटर पर सहायता लें।",
+            "en": "Without mobile, try Consumer ID login or get help at counter."
+        },
+        "navigateTo": "/auth/consumer"
+    },
+    {
+        "id": "auth_safe",
+        "question": "kya data safe hai",
+        "keywords": [
+            "data",
+            "safe",
+            "secure",
+            "surakshit"
+        ],
+        "variants": [
+            "mera data safe hai kya",
+            "privacy"
+        ],
+        "answer": {
+            "hi": "हां, आपका डेटा पूरी तरह सुरक्षित है। DPDP Act 2023 के तहत एन्क्रिप्टेड है।",
+            "en": "Yes, your data is fully secure. Encrypted under DPDP Act 2023."
+        }
+    },
+    {
+        "id": "auth_expire",
+        "question": "session expire ho gaya",
+        "keywords": [
+            "session",
+            "expire",
+            "timeout",
+            "khatam"
+        ],
+        "variants": [
+            "session khatam",
+            "auto logout"
+        ],
+        "answer": {
+            "hi": "सुरक्षा के लिए 2 मिनट की निष्क्रियता पर सत्र समाप्त हो जाता है। फिर से लॉगिन करें।",
+            "en": "Sessions expire after 2 minutes of inactivity for security. Login again."
+        }
+    },
+    {
+        "id": "auth_logout",
+        "question": "logout kaise karein",
+        "keywords": [
+            "logout",
+            "log",
+            "out",
+            "band"
+        ],
+        "variants": [
+            "kaise logout karu",
+            "session band karo"
+        ],
+        "answer": {
+            "hi": "ऊपर दाईं ओर 'Logout' बटन दबाएं। सत्र स्वतः भी समाप्त हो जाता है।",
+            "en": "Press 'Logout' button on top right. Session also auto-expires."
+        }
+    },
+    {
+        "id": "auth_consumer_forgot",
+        "question": "consumer id bhool gaya",
+        "keywords": [
+            "consumer",
+            "forgot",
+            "bhool",
+            "yaad"
+        ],
+        "variants": [
+            "account number bhool gaya",
+            "ID yaad nahi"
+        ],
+        "answer": {
+            "hi": "Consumer ID अपने पुराने बिल पर देखें या आधार से लॉगिन करें।",
+            "en": "Find Consumer ID on your old bill or login with Aadhaar instead."
+        },
+        "navigateTo": "/auth/aadhaar"
+    },
+    {
+        "id": "auth_password",
+        "question": "password reset karna hai",
+        "keywords": [
+            "password",
+            "reset",
+            "change",
+            "badalna"
+        ],
+        "variants": [
+            "password bhool gaya",
+            "change password"
+        ],
+        "answer": {
+            "hi": "SUVIDHA में पासवर्ड नहीं होता। आधार या OTP से लॉगिन करें।",
+            "en": "SUVIDHA uses no passwords. Login with Aadhaar or OTP."
+        }
+    },
+    {
+        "id": "pay_upi",
+        "question": "UPI se kaise bhugtan karein",
+        "keywords": [
+            "upi",
+            "payment",
+            "bhugtan",
+            "gpay"
+        ],
+        "variants": [
+            "UPI se pay kaise karu",
+            "GPay se payment"
+        ],
+        "answer": {
+            "hi": "बिल फेच करें → 'Pay Now' दबाएं → UPI चुनें → QR स्कैन करें या UPI ID डालें।",
+            "en": "Fetch bill → Press 'Pay Now' → Select UPI → Scan QR or enter UPI ID."
+        },
+        "navigateTo": "/payment"
+    },
+    {
+        "id": "pay_card",
+        "question": "card payment kaise karein",
+        "keywords": [
+            "card",
+            "payment",
+            "credit",
+            "debit"
+        ],
+        "variants": [
+            "credit card se pay",
+            "debit card payment"
+        ],
+        "answer": {
+            "hi": "'Pay Now' → Card Payment चुनें → कार्ड नंबर, एक्सपायरी और CVV डालें।",
+            "en": "'Pay Now' → Select Card Payment → Enter card number, expiry and CVV."
+        },
+        "navigateTo": "/payment"
+    },
+    {
+        "id": "pay_cash",
+        "question": "cash se kaise bhare",
+        "keywords": [
+            "cash",
+            "naqad",
+            "paisa",
+            "note"
+        ],
+        "variants": [
+            "cash payment kaise",
+            "naqad se pay"
+        ],
+        "answer": {
+            "hi": "'Pay Now' → Cash Payment चुनें → कैश एक्सेप्टर में नोट डालें।",
+            "en": "'Pay Now' → Select Cash → Insert notes in cash acceptor."
+        },
+        "navigateTo": "/payment"
+    },
+    {
+        "id": "pay_fail",
+        "question": "transaction fail hua",
+        "keywords": [
+            "transaction",
+            "fail",
+            "error",
+            "nahi"
+        ],
+        "variants": [
+            "payment fail ho gaya",
+            "paisa kat gaya"
+        ],
+        "answer": {
+            "hi": "ट्रांजैक्शन फेल होने पर पैसे 24-48 घंटे में वापस आ जाएंगे। रिसीप्ट सेव करें।",
+            "en": "Failed transaction amount will be refunded in 24-48 hours. Save receipt."
+        }
+    },
+    {
+        "id": "pay_refund",
+        "question": "refund kab aayega",
+        "keywords": [
+            "refund",
+            "wapas",
+            "return",
+            "money"
+        ],
+        "variants": [
+            "paisa kab wapas aayega",
+            "refund status"
+        ],
+        "answer": {
+            "hi": "रिफंड 3-7 कार्य दिवसों में आपके बैंक अकाउंट में आ जाएगा।",
+            "en": "Refund will be credited to your bank account in 3-7 working days."
+        }
+    },
+    {
+        "id": "pay_receipt",
+        "question": "receipt kahan milegi",
+        "keywords": [
+            "receipt",
+            "raseed",
+            "download",
+            "print"
+        ],
+        "variants": [
+            "raseed chahiye",
+            "receipt download"
+        ],
+        "answer": {
+            "hi": "पेमेंट के बाद 'Download Receipt' बटन दबाएं। PDF डाउनलोड हो जाएगी।",
+            "en": "Press 'Download Receipt' button after payment. PDF will be downloaded."
+        }
+    },
+    {
+        "id": "pay_bbps",
+        "question": "BBPS kya hai",
+        "keywords": [
+            "bbps",
+            "bharat",
+            "bill",
+            "payment"
+        ],
+        "variants": [
+            "BBPS system kya hai",
+            "bharat bill pay"
+        ],
+        "answer": {
+            "hi": "BBPS (भारत बिल पेमेंट सिस्टम) RBI की NPCI द्वारा संचालित बिल भुगतान प्रणाली है।",
+            "en": "BBPS is RBI's NPCI operated bill payment system for all utility bills."
+        }
+    },
+    {
+        "id": "pay_multiple",
+        "question": "multiple bills ek saath bhare",
+        "keywords": [
+            "multiple",
+            "bills",
+            "saath",
+            "ek"
+        ],
+        "variants": [
+            "sab bill ek saath",
+            "batch payment"
+        ],
+        "answer": {
+            "hi": "एक-एक करके बिल भरें। हर बिल के लिए अलग ट्रांजैक्शन होगी।",
+            "en": "Pay bills one by one. Each bill is a separate transaction."
+        }
+    },
+    {
+        "id": "pay_limit",
+        "question": "payment limit kya hai",
+        "keywords": [
+            "payment",
+            "limit",
+            "maximum",
+            "kitna"
+        ],
+        "variants": [
+            "kitna pay kar sakte hain",
+            "max amount"
+        ],
+        "answer": {
+            "hi": "UPI: ₹1 लाख/ट्रांजैक्शन, Card: बैंक लिमिट, Cash: ₹50,000/दिन।",
+            "en": "UPI: ₹1 lakh/transaction, Card: Bank limit, Cash: ₹50,000/day."
+        }
+    },
+    {
+        "id": "pay_pending",
+        "question": "payment pending hai",
+        "keywords": [
+            "payment",
+            "pending",
+            "process",
+            "wait"
+        ],
+        "variants": [
+            "payment abhi tak pending",
+            "status pending"
+        ],
+        "answer": {
+            "hi": "पेंडिंग पेमेंट 30 मिनट में अपडेट हो जाएगी। स्टेटस ट्रैकर में चेक करें।",
+            "en": "Pending payment will update in 30 minutes. Check in Status Tracker."
+        },
+        "navigateTo": "/status"
+    },
+    {
+        "id": "conn_docs",
+        "question": "new connection ke liye documents",
+        "keywords": [
+            "documents",
+            "connection",
+            "new",
+            "kagaz"
+        ],
+        "variants": [
+            "kya documents chahiye",
+            "kagaz kya lagne hain"
+        ],
+        "answer": {
+            "hi": "ज़रूरी दस्तावेज़: आधार, एड्रेस प्रूफ, प्रॉपर्टी डॉक्यूमेंट, पासपोर्ट फोटो।",
+            "en": "Required: Aadhaar, address proof, property document, passport photo."
+        },
+        "navigateTo": "/new-connection"
+    },
+    {
+        "id": "conn_time",
+        "question": "connection kitne din me milega",
+        "keywords": [
+            "connection",
+            "time",
+            "days",
+            "kitna"
+        ],
+        "variants": [
+            "kitna time lagega",
+            "kab milega connection"
+        ],
+        "answer": {
+            "hi": "नया कनेक्शन 15-20 कार्य दिवसों में मिलता है। स्टेटस ट्रैक करते रहें।",
+            "en": "New connection takes 15-20 working days. Keep tracking status."
+        }
+    },
+    {
+        "id": "conn_inspect",
+        "question": "inspection kab hogi",
+        "keywords": [
+            "inspection",
+            "visit",
+            "jaanch"
+        ],
+        "variants": [
+            "officer kab aayega",
+            "site visit kab"
+        ],
+        "answer": {
+            "hi": "साइट इंस्पेक्शन आवेदन के 5-7 दिन बाद होता है। SMS से सूचना मिलेगी।",
+            "en": "Site inspection happens 5-7 days after application. You'll get SMS notification."
+        }
+    },
+    {
+        "id": "conn_status",
+        "question": "application status kaise dekhe",
+        "keywords": [
+            "application",
+            "status",
+            "check",
+            "dekhe"
+        ],
+        "variants": [
+            "mera application kahan tak aaya",
+            "status check"
+        ],
+        "answer": {
+            "hi": "'स्टेटस ट्रैकर' में अपना एप्लिकेशन नंबर डालकर स्टेटस देखें।",
+            "en": "Enter application number in 'Status Tracker' to check status."
+        },
+        "navigateTo": "/status"
+    },
+    {
+        "id": "conn_fees",
+        "question": "connection fees kitni hai",
+        "keywords": [
+            "connection",
+            "fees",
+            "cost",
+            "charge"
+        ],
+        "variants": [
+            "kitna paisa lagega",
+            "connection ka kharcha"
+        ],
+        "answer": {
+            "hi": "कनेक्शन फीस सर्विस और लोड पर निर्भर है। आवेदन में अनुमान दिखेगा।",
+            "en": "Connection fees depend on service and load. Estimate shown during application."
+        }
+    },
+    {
+        "id": "conn_commercial",
+        "question": "commercial connection chahiye",
+        "keywords": [
+            "commercial",
+            "business",
+            "vyapar",
+            "dukaan"
+        ],
+        "variants": [
+            "dukaan ke liye connection",
+            "commercial meter"
+        ],
+        "answer": {
+            "hi": "कमर्शियल कनेक्शन: 'नया कनेक्शन' → Connection Type: Commercial चुनें।",
+            "en": "Commercial connection: 'New Connection' → Select Connection Type: Commercial."
+        },
+        "navigateTo": "/new-connection"
+    },
+    {
+        "id": "conn_reject",
+        "question": "application reject ho gaya",
+        "keywords": [
+            "reject",
+            "cancel",
+            "refused",
+            "mana"
+        ],
+        "variants": [
+            "application reject kyu hua",
+            "mana kar diya"
+        ],
+        "answer": {
+            "hi": "रिजेक्शन का कारण SMS/ईमेल में बताया जाएगा। सुधार करके फिर से आवेदन करें।",
+            "en": "Rejection reason will be in SMS/email. Correct and reapply."
+        }
+    },
+    {
+        "id": "conn_reapply",
+        "question": "reapply kaise karein",
+        "keywords": [
+            "reapply",
+            "dubara",
+            "again",
+            "phir"
+        ],
+        "variants": [
+            "dubara apply kaise karu",
+            "phir se form"
+        ],
+        "answer": {
+            "hi": "'नया कनेक्शन' में फिर से आवेदन करें। पिछली गलतियां सुधारें।",
+            "en": "Apply again in 'New Connections'. Correct previous mistakes."
+        },
+        "navigateTo": "/new-connection"
+    },
+    {
+        "id": "griev_file",
+        "question": "shikayat kaise darj karein",
+        "keywords": [
+            "shikayat",
+            "complaint",
+            "darj",
+            "file"
+        ],
+        "variants": [
+            "complaint kaise karu",
+            "samasyaa batani hai"
+        ],
+        "answer": {
+            "hi": "'शिकायत' पेज पर जाएं → श्रेणी चुनें → विवरण लिखें → 'Submit' दबाएं।",
+            "en": "Go to 'Complaints' → Select category → Write details → Press 'Submit'."
+        },
+        "navigateTo": "/grievance"
+    },
+    {
+        "id": "griev_id",
+        "question": "complaint ID kahan milega",
+        "keywords": [
+            "complaint",
+            "id",
+            "number",
+            "reference"
+        ],
+        "variants": [
+            "shikayat number kya hai",
+            "complaint reference"
+        ],
+        "answer": {
+            "hi": "शिकायत दर्ज करने पर तुरंत Complaint ID मिलेगी। SMS भी आएगा।",
+            "en": "You get Complaint ID immediately after filing. SMS will also be sent."
+        }
+    },
+    {
+        "id": "griev_track",
+        "question": "complaint status track kaise karein",
+        "keywords": [
+            "complaint",
+            "track",
+            "status",
+            "check"
+        ],
+        "variants": [
+            "shikayat ka status",
+            "complaint kahan tak aayi"
+        ],
+        "answer": {
+            "hi": "'स्टेटस ट्रैकर' में Complaint ID डालें और स्टेटस देखें।",
+            "en": "Enter Complaint ID in 'Status Tracker' to check status."
+        },
+        "navigateTo": "/status"
+    },
+    {
+        "id": "griev_officer",
+        "question": "officer se baat karni hai",
+        "keywords": [
+            "officer",
+            "baat",
+            "contact",
+            "milna"
+        ],
+        "variants": [
+            "adhikari se milna hai",
+            "officer ka number"
+        ],
+        "answer": {
+            "hi": "अधिकारी का विवरण शिकायत स्टेटस में दिखता है। काउंटर पर भी मिल सकते हैं।",
+            "en": "Officer details shown in complaint status. Can also meet at counter."
+        }
+    },
+    {
+        "id": "griev_escalate",
+        "question": "complaint escalate kaise karein",
+        "keywords": [
+            "escalate",
+            "upar",
+            "senior",
+            "badhana"
+        ],
+        "variants": [
+            "aur upar shikayat karu",
+            "senior officer"
+        ],
+        "answer": {
+            "hi": "7 दिन में समाधान न हो तो CPGRAMS पोर्टल पर एस्केलेट करें।",
+            "en": "If not resolved in 7 days, escalate on CPGRAMS portal."
+        }
+    },
+    {
+        "id": "griev_cpgrams",
+        "question": "CPGRAMS kya hai",
+        "keywords": [
+            "cpgrams",
+            "central",
+            "grievance",
+            "portal"
+        ],
+        "variants": [
+            "CPGRAMS meaning",
+            "central complaint system"
+        ],
+        "answer": {
+            "hi": "CPGRAMS: केंद्रीय लोक शिकायत निवारण प्रणाली। केंद्र सरकार की शिकायत पोर्टल।",
+            "en": "CPGRAMS: Central Public Grievance Redressal System. Central govt complaint portal."
+        }
+    },
+    {
+        "id": "griev_resolve",
+        "question": "complaint ka resolution time",
+        "keywords": [
+            "resolution",
+            "time",
+            "kitna",
+            "din"
+        ],
+        "variants": [
+            "kitne din me solve hoga",
+            "complaint kab theek hogi"
+        ],
+        "answer": {
+            "hi": "सामान्य: 5-7 दिन, तत्काल: 48 घंटे, आपातकालीन: 4 घंटे।",
+            "en": "Normal: 5-7 days, Urgent: 48 hours, Emergency: 4 hours."
+        }
+    },
+    {
+        "id": "griev_photo",
+        "question": "photo kaise attach karein",
+        "keywords": [
+            "photo",
+            "attach",
+            "image",
+            "camera"
+        ],
+        "variants": [
+            "photo upload",
+            "camera se photo"
+        ],
+        "answer": {
+            "hi": "शिकायत फॉर्म में 'Photo Evidence' बटन दबाएं → फोटो चुनें या कैमरा से लें।",
+            "en": "Press 'Photo Evidence' in complaint form → Select photo or take from camera."
+        }
+    },
+    {
+        "id": "scheme_pmkisan",
+        "question": "PM-KISAN kya hai",
+        "keywords": [
+            "pmkisan",
+            "pm",
+            "kisan",
+            "farmer"
+        ],
+        "variants": [
+            "kisan yojana",
+            "PM kisan scheme"
+        ],
+        "answer": {
+            "hi": "PM-KISAN: किसानों को ₹6000/साल तीन किस्तों में सीधे बैंक में।",
+            "en": "PM-KISAN: ₹6000/year to farmers in 3 installments directly to bank."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_ayush",
+        "question": "Ayushman card kaise banwaye",
+        "keywords": [
+            "ayushman",
+            "bharat",
+            "card",
+            "health"
+        ],
+        "variants": [
+            "ayushman card apply",
+            "health card"
+        ],
+        "answer": {
+            "hi": "आयुष्मान कार्ड CSC सेंटर या ऑनलाइन बनवाएं। ₹5 लाख मुफ्त इलाज।",
+            "en": "Get Ayushman card at CSC center or online. ₹5 lakh free treatment."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_ujjwala",
+        "question": "Ujjwala yojana kya hai",
+        "keywords": [
+            "ujjwala",
+            "lpg",
+            "gas",
+            "free"
+        ],
+        "variants": [
+            "free gas connection",
+            "ujjwala scheme"
+        ],
+        "answer": {
+            "hi": "उज्ज्वला योजना: BPL महिलाओं को मुफ्त LPG कनेक्शन और पहली रिफिल।",
+            "en": "Ujjwala: Free LPG connection and first refill for BPL women."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_awas",
+        "question": "PM Awas Yojana kaise apply karein",
+        "keywords": [
+            "awas",
+            "housing",
+            "makan",
+            "ghar"
+        ],
+        "variants": [
+            "ghar ke liye scheme",
+            "housing scheme"
+        ],
+        "answer": {
+            "hi": "PM आवास: गरीब परिवारों को सस्ते मकान। नजदीकी ULB ऑफिस में आवेदन करें।",
+            "en": "PM Awas: Affordable housing for poor. Apply at nearest ULB office."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_mnrega",
+        "question": "MNREGA job card kaise banaye",
+        "keywords": [
+            "mnrega",
+            "nrega",
+            "job",
+            "card",
+            "rojgar"
+        ],
+        "variants": [
+            "job card apply",
+            "rozgar guarantee"
+        ],
+        "answer": {
+            "hi": "MNREGA जॉब कार्ड ग्राम पंचायत से बनवाएं। 100 दिन रोज़गार गारंटी।",
+            "en": "Get MNREGA job card from Gram Panchayat. 100 days employment guarantee."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_scholarship",
+        "question": "scholarship kaise apply karein",
+        "keywords": [
+            "scholarship",
+            "chatravriti",
+            "student",
+            "padhai"
+        ],
+        "variants": [
+            "scholarship form",
+            "chatravriti apply"
+        ],
+        "answer": {
+            "hi": "छात्रवृत्ति: National Scholarship Portal (scholarships.gov.in) पर ऑनलाइन आवेदन करें।",
+            "en": "Apply online at National Scholarship Portal (scholarships.gov.in)."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_mudra",
+        "question": "Mudra loan kaise le",
+        "keywords": [
+            "mudra",
+            "loan",
+            "business",
+            "vyapar"
+        ],
+        "variants": [
+            "mudra yojana",
+            "small business loan"
+        ],
+        "answer": {
+            "hi": "मुद्रा लोन: ₹10 लाख तक लोन छोटे व्यापार के लिए। बैंक में आवेदन करें।",
+            "en": "Mudra loan: Up to ₹10 lakh for small business. Apply at any bank."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_jandhan",
+        "question": "Jan Dhan account kaise kholein",
+        "keywords": [
+            "jan",
+            "dhan",
+            "account",
+            "bank",
+            "zero"
+        ],
+        "variants": [
+            "zero balance account",
+            "jan dhan yojana"
+        ],
+        "answer": {
+            "hi": "जन धन खाता किसी भी बैंक में आधार से खुलवाएं। ज़ीरो बैलेंस, मुफ्त बीमा।",
+            "en": "Open Jan Dhan account at any bank with Aadhaar. Zero balance, free insurance."
+        }
+    },
+    {
+        "id": "scheme_eligibility",
+        "question": "eligibility kaise check karein",
+        "keywords": [
+            "eligibility",
+            "yogyata",
+            "check",
+            "patrata"
+        ],
+        "variants": [
+            "kya main eligible hun",
+            "scheme ke liye yogya"
+        ],
+        "answer": {
+            "hi": "'सरकारी योजनाएं' पेज पर हर योजना में 'Check Eligibility' बटन है।",
+            "en": "Each scheme has 'Check Eligibility' button on Government Schemes page."
+        },
+        "navigateTo": "/schemes"
+    },
+    {
+        "id": "scheme_csc",
+        "question": "CSC centre kahan hai",
+        "keywords": [
+            "csc",
+            "centre",
+            "center",
+            "jan",
+            "seva"
+        ],
+        "variants": [
+            "nearest CSC",
+            "jan seva kendra"
+        ],
+        "answer": {
+            "hi": "नजदीकी CSC सेंटर locator.csccloud.in पर खोजें।",
+            "en": "Find nearest CSC center at locator.csccloud.in"
+        }
+    },
+    {
+        "id": "kiosk_what",
+        "question": "kiosk kya hai",
+        "keywords": [
+            "kiosk",
+            "suvidha",
+            "machine",
+            "yeh"
+        ],
+        "variants": [
+            "yeh machine kya hai",
+            "suvidha kya karta hai"
+        ],
+        "answer": {
+            "hi": "SUVIDHA किओस्क एक डिजिटल हेल्पडेस्क है जहां आप बिल भर सकते हैं, शिकायत कर सकते हैं, और सरकारी योजनाओं की जानकारी ले सकते हैं।",
+            "en": "SUVIDHA kiosk is a digital helpdesk for bill payment, complaints, and government scheme info."
+        }
+    },
+    {
+        "id": "kiosk_timing",
+        "question": "kiosk ka timing kya hai",
+        "keywords": [
+            "timing",
+            "time",
+            "kab",
+            "open"
+        ],
+        "variants": [
+            "kiosk kab khulta hai",
+            "office timing"
+        ],
+        "answer": {
+            "hi": "किओस्क सोमवार-शनिवार सुबह 9 बजे से शाम 5 बजे तक उपलब्ध है।",
+            "en": "Kiosk available Monday-Saturday 9AM-5PM."
+        }
+    },
+    {
+        "id": "kiosk_where",
+        "question": "kiosk kahan available hai",
+        "keywords": [
+            "kiosk",
+            "kahan",
+            "where",
+            "location"
+        ],
+        "variants": [
+            "nearest kiosk",
+            "kiosk ki jagah"
+        ],
+        "answer": {
+            "hi": "SUVIDHA किओस्क नगरपालिका कार्यालयों, CSC सेंटरों और प्रमुख सरकारी भवनों में उपलब्ध है।",
+            "en": "SUVIDHA kiosks available at municipal offices, CSC centers and major govt buildings."
+        }
+    },
+    {
+        "id": "kiosk_help",
+        "question": "help chahiye",
+        "keywords": [
+            "help",
+            "madad",
+            "sahayata",
+            "assist"
+        ],
+        "variants": [
+            "madad karo",
+            "kuch samajh nahi aa raha"
+        ],
+        "answer": {
+            "hi": "मैं SUVIDHA AI असिस्टेंट हूं। बताइए आपको किस सेवा में मदद चाहिए?",
+            "en": "I'm SUVIDHA AI assistant. Tell me which service you need help with."
+        }
+    },
+    {
+        "id": "kiosk_voice",
+        "question": "voice mode kaise use karein",
+        "keywords": [
+            "voice",
+            "bol",
+            "mike",
+            "microphone"
+        ],
+        "variants": [
+            "awaaz se kaise karu",
+            "bolke kaam"
+        ],
+        "answer": {
+            "hi": "नीचे दाईं ओर माइक बटन दबाएं और बोलें। AI आपकी बात समझेगा।",
+            "en": "Press mic button on bottom right and speak. AI will understand you."
+        }
+    },
+    {
+        "id": "kiosk_touch",
+        "question": "touch mode kaise use karein",
+        "keywords": [
+            "touch",
+            "screen",
+            "tap",
+            "dabaye"
+        ],
+        "variants": [
+            "touchscreen kaise use karu",
+            "screen pe tap"
+        ],
+        "answer": {
+            "hi": "स्क्रीन पर बटन दबाकर काम करें। बड़े बटन और आसान नेविगेशन है।",
+            "en": "Tap buttons on screen to navigate. Large buttons and easy navigation."
+        }
+    },
+    {
+        "id": "kiosk_lang",
+        "question": "language change kaise karein",
+        "keywords": [
+            "language",
+            "bhasha",
+            "change",
+            "badalna"
+        ],
+        "variants": [
+            "bhasha badalni hai",
+            "hindi me karo"
+        ],
+        "answer": {
+            "hi": "ऊपर 'Language' बैज दबाकर भाषा बदलें।",
+            "en": "Press 'Language' badge on top to change language."
+        }
+    },
+    {
+        "id": "kiosk_timeout",
+        "question": "session timeout kya hai",
+        "keywords": [
+            "timeout",
+            "session",
+            "expire",
+            "khatam"
+        ],
+        "variants": [
+            "kitni der me band hoga",
+            "auto logout"
+        ],
+        "answer": {
+            "hi": "2 मिनट की निष्क्रियता पर सत्र समाप्त हो जाता है। स्क्रीन टच करते रहें।",
+            "en": "Session expires after 2 minutes of inactivity. Keep touching screen."
+        }
+    },
+    {
+        "id": "kiosk_access",
+        "question": "accessibility options kya hain",
+        "keywords": [
+            "accessibility",
+            "font",
+            "contrast",
+            "bada"
+        ],
+        "variants": [
+            "font bada karo",
+            "screen dark karo"
+        ],
+        "answer": {
+            "hi": "ऊपर Font Size (🔤) और Contrast (🔆) बटन से सेटिंग बदलें।",
+            "en": "Change settings with Font Size (🔤) and Contrast (🔆) buttons on top."
+        }
+    },
+    {
+        "id": "extra_digilocker",
+        "question": "DigiLocker kya hai",
+        "keywords": [
+            "digilocker",
+            "digital",
+            "document",
+            "locker"
+        ],
+        "variants": [
+            "digilocker kaise use karu",
+            "digital documents"
+        ],
+        "answer": {
+            "hi": "DigiLocker सरकारी दस्तावेज़ों का डिजिटल लॉकर है। आधार से लिंक होता है।",
+            "en": "DigiLocker is a digital locker for government documents. Linked with Aadhaar."
+        }
+    },
+    {
+        "id": "extra_bbps_info",
+        "question": "BBPS se bill kaise bhare",
+        "keywords": [
+            "bbps",
+            "bill",
+            "payment",
+            "system"
+        ],
+        "variants": [
+            "bbps through payment",
+            "bharat bill"
+        ],
+        "answer": {
+            "hi": "SUVIDHA BBPS से जुड़ा है। कोई भी यूटिलिटी बिल यहां भर सकते हैं।",
+            "en": "SUVIDHA is connected to BBPS. Pay any utility bill here."
+        },
+        "navigateTo": "/bill-pay-guest"
+    },
+    {
+        "id": "extra_aadhaar_what",
+        "question": "Aadhaar kya hai",
+        "keywords": [
+            "aadhaar",
+            "uid",
+            "identity",
+            "pehchaan"
+        ],
+        "variants": [
+            "aadhaar card kya hai",
+            "UID number"
+        ],
+        "answer": {
+            "hi": "आधार 12 अंकों की विशिष्ट पहचान संख्या है जो UIDAI जारी करता है।",
+            "en": "Aadhaar is a 12-digit unique identity number issued by UIDAI."
+        }
+    },
+    {
+        "id": "extra_dpdp",
+        "question": "DPDP Act kya hai",
+        "keywords": [
+            "dpdp",
+            "privacy",
+            "data",
+            "protection"
+        ],
+        "variants": [
+            "data protection law",
+            "privacy act"
+        ],
+        "answer": {
+            "hi": "DPDP Act 2023 भारत का डेटा सुरक्षा कानून है। आपकी प्राइवेसी की रक्षा करता है।",
+            "en": "DPDP Act 2023 is India's data protection law. Protects your privacy."
+        }
+    }
+]
