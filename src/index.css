@@ -32,28 +32,37 @@ body {
 }
 
 /* Font size levels */
-body.font-large { --base-font-size: 22px; }
-body.font-xl { --base-font-size: 26px; }
+body.font-large {
+  --base-font-size: 22px;
+}
+
+body.font-xl {
+  --base-font-size: 26px;
+}
 
 /* High contrast mode */
 body.high-contrast {
   background: #000000 !important;
   color: #FFFFFF !important;
 }
+
 body.high-contrast .bg-white,
 body.high-contrast .bg-surface {
   background: #000000 !important;
   color: #FFFFFF !important;
 }
+
 body.high-contrast .text-text-primary,
 body.high-contrast .text-text-secondary {
   color: #FFFFFF !important;
 }
+
 body.high-contrast a,
 body.high-contrast button {
   color: #FFD700 !important;
   border-color: #FFD700 !important;
 }
+
 body.high-contrast .bg-navy,
 body.high-contrast .bg-navy-500 {
   background: #000066 !important;
@@ -93,13 +102,20 @@ body.high-contrast .bg-navy-500 {
   overflow: hidden;
   white-space: nowrap;
 }
+
 .marquee-text {
   display: inline-block;
   animation: marquee 40s linear infinite;
 }
+
 @keyframes marquee {
-  0% { transform: translateX(100%); }
-  100% { transform: translateX(-100%); }
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
 }
 
 /* Touch ripple effect */
@@ -107,6 +123,7 @@ body.high-contrast .bg-navy-500 {
   position: relative;
   overflow: hidden;
 }
+
 .touch-ripple::after {
   content: '';
   position: absolute;
@@ -120,6 +137,7 @@ body.high-contrast .bg-navy-500 {
   transition: width 0.4s, height 0.4s, opacity 0.4s;
   opacity: 0;
 }
+
 .touch-ripple:active::after {
   width: 300px;
   height: 300px;
@@ -142,6 +160,7 @@ body.high-contrast .bg-navy-500 {
   font-size: 1rem;
   touch-action: manipulation;
 }
+
 .kiosk-btn:active {
   transform: scale(0.97);
 }
@@ -152,6 +171,7 @@ body.high-contrast .bg-navy-500 {
   border: none;
   box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
 }
+
 .kiosk-btn-primary:hover {
   box-shadow: 0 6px 20px rgba(255, 107, 0, 0.4);
 }
@@ -176,6 +196,7 @@ body.high-contrast .bg-navy-500 {
   transition: transform 0.2s, box-shadow 0.2s;
   overflow: hidden;
 }
+
 .kiosk-card:hover {
   transform: scale(1.02);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
@@ -199,6 +220,7 @@ body.high-contrast .bg-navy-500 {
   touch-action: manipulation;
   user-select: none;
 }
+
 .keypad-key:active {
   transform: scale(0.95);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
@@ -216,24 +238,47 @@ body.high-contrast .bg-navy-500 {
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
+
 .otp-box:focus {
   border-color: #1B3A6B;
   box-shadow: 0 0 0 3px rgba(27, 58, 107, 0.1);
 }
 
 /* Scrollbar styling */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #f1f1f1; }
-::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #a1a1a1; }
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
 
 /* Breathing glow for touch-to-start text */
 .breathing-glow {
   animation: breathingGlow 2s ease-in-out infinite;
 }
+
 @keyframes breathingGlow {
-  0%, 100% { opacity: 0.7; text-shadow: 0 0 10px rgba(255, 107, 0, 0.3); }
-  50% { opacity: 1; text-shadow: 0 0 20px rgba(255, 107, 0, 0.6), 0 0 40px rgba(255, 107, 0, 0.3); }
+
+  0%,
+  100% {
+    opacity: 0.7;
+    text-shadow: 0 0 10px rgba(255, 107, 0, 0.3);
+  }
+
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 20px rgba(255, 107, 0, 0.6), 0 0 40px rgba(255, 107, 0, 0.3);
+  }
 }
 
 /* Status pipeline */
@@ -242,20 +287,26 @@ body.high-contrast .bg-navy-500 {
   align-items: center;
   gap: 8px;
 }
+
 .status-step-active {
   color: #FF6B00;
   font-weight: 700;
 }
+
 .status-step-done {
   color: #138808;
 }
+
 .status-step-pending {
   color: #9CA3AF;
 }
 
 /* reduce motion */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
@@ -268,6 +319,7 @@ body.high-contrast .bg-navy-500 {
   padding: 8px 0;
   overflow: hidden;
 }
+
 .news-ticker-text {
   display: inline-block;
   white-space: nowrap;
@@ -276,6 +328,114 @@ body.high-contrast .bg-navy-500 {
 
 /* Print styles for receipt */
 @media print {
-  .no-print { display: none !important; }
-  body { background: white !important; }
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   BLIND MODE — Full accessibility override
+   ══════════════════════════════════════════════ */
+body.blind-mode {
+  --base-font-size: 24px;
+  background: #000000 !important;
+  color: #FFFFFF !important;
+  line-height: 1.8 !important;
+}
+
+body.blind-mode * {
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+body.blind-mode :focus {
+  outline: 4px solid #FFD700 !important;
+  outline-offset: 2px !important;
+}
+
+body.blind-mode .glass-card {
+  background: #111111 !important;
+  border: 2px solid #444 !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+body.blind-mode button,
+body.blind-mode .kiosk-btn,
+body.blind-mode a[role="button"] {
+  background: #FFD700 !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  font-weight: 700 !important;
+  font-size: 20px !important;
+}
+
+body.blind-mode button:focus,
+body.blind-mode .kiosk-btn:focus {
+  outline: 4px solid #FFFFFF !important;
+  outline-offset: 3px !important;
+}
+
+body.blind-mode .bg-white,
+body.blind-mode .bg-surface,
+body.blind-mode .bg-gray-50,
+body.blind-mode .bg-gray-100 {
+  background: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+body.blind-mode .text-text-primary,
+body.blind-mode .text-text-secondary,
+body.blind-mode .text-gray-500,
+body.blind-mode .text-gray-600,
+body.blind-mode .text-gray-700 {
+  color: #FFFFFF !important;
+}
+
+body.blind-mode .bg-navy,
+body.blind-mode .bg-navy-500,
+body.blind-mode .bg-gradient-to-r,
+body.blind-mode .bg-gradient-to-br {
+  background: #111111 !important;
+}
+
+/* Collapse grids to single column numbered lists */
+body.blind-mode .grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+/* Kill decorative animations */
+body.blind-mode .breathing-glow,
+body.blind-mode .animate-pulse,
+body.blind-mode .animate-bounce {
+  animation: none !important;
+}
+
+/* Keep functional animations only */
+body.blind-mode .animate-spin {
+  animation: spin 1s linear infinite !important;
+}
+
+/* Blind mode listening bar pulse */
+@keyframes blindPulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.blind-listening-pulse {
+  animation: blindPulse 1.5s ease-in-out infinite;
 }

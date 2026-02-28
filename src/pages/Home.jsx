@@ -40,7 +40,9 @@ export default function Home() {
                 </div>
                 <div className="grid grid-cols-2 gap-4 mb-6">
                     {services.map((s, i) => (
-                        <motion.div key={s.key} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.1 }}>
+                        <motion.div key={s.key} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.1 }}
+                            data-blind-option={i + 1}
+                            aria-label={t(`home.services.${s.key}.title`)}>
                             <ServiceCard icon={s.icon} title={t(`home.services.${s.key}.title`)} subtitle={t(`home.services.${s.key}.sub`)} gradient={s.gradient} onClick={() => navigate(s.route)} />
                         </motion.div>
                     ))}

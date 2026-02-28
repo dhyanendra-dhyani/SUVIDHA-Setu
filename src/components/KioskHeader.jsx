@@ -47,6 +47,14 @@ export default function KioskHeader() {
                         <h1 className="text-xl font-bold text-navy tracking-wide">{t('app.title')}</h1>
                         <p className="text-xs text-text-secondary">{t('app.cdac')}</p>
                     </div>
+                    {/* Consistent C-DAC + MeitY badges */}
+                    <div className="hidden sm:flex items-center gap-2 ml-3 pl-3 border-l border-gray-200">
+                        <div className="w-7 h-7 bg-navy-50 rounded-md flex items-center justify-center text-[10px] font-extrabold text-navy border border-navy/10">C</div>
+                        <span className="text-xs text-text-secondary font-medium">C-DAC</span>
+                        <div className="w-px h-5 bg-gray-200 mx-1" />
+                        <div className="w-7 h-7 bg-saffron-50 rounded-md flex items-center justify-center text-[10px] font-extrabold text-saffron border border-saffron/10">M</div>
+                        <span className="text-xs text-text-secondary font-medium">MeitY</span>
+                    </div>
                 </div>
                 <div className="flex items-center gap-2">
                     <button onClick={() => navigate('/language')} className="flex items-center gap-1 px-2 py-1 rounded-lg border border-gray-200 text-sm hover:bg-gray-50 transition-colors" title="Change Language">

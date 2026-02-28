@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { Globe, ChevronDown } from 'lucide-react';
 import useSessionStore from '../store/useSessionStore';
 import i18n from '../i18n';
+import BlindModeButton from '../components/BlindModeButton';
 
 const topLangs = [
     { code: 'en', name: 'English', native: 'English' },
@@ -45,7 +46,10 @@ export default function LanguageSelect() {
     };
 
     return (
-        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="min-h-screen bg-surface">
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="min-h-screen bg-surface relative">
+            {/* Blind Mode activation button */}
+            <BlindModeButton onActivate={() => navigate('/language')} />
+
             <div className="max-w-[1080px] mx-auto px-4 py-8">
                 <div className="text-center mb-8">
                     <Globe size={48} className="mx-auto text-navy mb-4" />
@@ -56,6 +60,8 @@ export default function LanguageSelect() {
                 <div className="grid grid-cols-2 gap-4 mb-4">
                     {topLangs.slice(0, 2).map(l => (
                         <motion.button key={l.code} whileTap={{ scale: 0.97 }} onClick={() => pick(l)}
+                            data-blind-option={topLangs.indexOf(l) + 1}
+                            aria-label={`${l.name} - ${l.native}`}
                             className={`p-6 rounded-2xl border-2 text-center transition-all min-h-[120px] ${selected === l.code ? 'border-saffron bg-saffron/10' : 'border-navy/20 bg-white hover:border-saffron'}`}>
                             <p className="text-2xl font-bold text-navy">{l.native}</p>
                             <p className="text-sm text-text-secondary mt-1">{l.name}</p>

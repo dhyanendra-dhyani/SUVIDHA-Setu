@@ -1793,5 +1793,666 @@
             "hi": "DPDP Act 2023 भारत का डेटा सुरक्षा कानून है। आपकी प्राइवेसी की रक्षा करता है।",
             "en": "DPDP Act 2023 is India's data protection law. Protects your privacy."
         }
+    },
+    {
+        "id": "meter_submit",
+        "question": "kiosk par meter reading kaise submit karein",
+        "keywords": [
+            "meter",
+            "reading",
+            "submit",
+            "kiosk",
+            "dena"
+        ],
+        "variants": [
+            "meter reading kaise de",
+            "self meter reading submit",
+            "meter ka photo"
+        ],
+        "answer": {
+            "hi": "किओस्क पर मीटर रीडिंग सबमिट करने के लिए: 1) लॉगिन करें 2) डैशबोर्ड में 'कनेक्शन' टैब खोलें 3) 'Submit Meter Reading' दबाएं 4) मीटर पर दिख रही संख्या डालें। फोटो भी अपलोड कर सकते हैं।",
+            "en": "To submit meter reading at kiosk: 1) Login 2) Go to 'Connections' tab in dashboard 3) Press 'Submit Meter Reading' 4) Enter the number shown on your meter. You can also upload a photo."
+        },
+        "navigateTo": "/dashboard",
+        "followUpSuggestions": [
+            "meter reading cycle dates",
+            "bill dispute"
+        ]
+    },
+    {
+        "id": "meter_wrong",
+        "question": "meter reading galat hai to kya karein",
+        "keywords": [
+            "meter",
+            "reading",
+            "wrong",
+            "galat",
+            "correction"
+        ],
+        "variants": [
+            "meter reading incorrect",
+            "galat reading aayi",
+            "wrong meter reading on bill"
+        ],
+        "answer": {
+            "hi": "अगर मीटर रीडिंग गलत है तो: 1) 'शिकायत' में 'Billing Dispute' चुनें 2) सही रीडिंग और मीटर की फोटो अपलोड करें 3) 15 दिन में सुधार हो जाएगा। हेल्पलाइन: 1912",
+            "en": "If meter reading is wrong: 1) Select 'Billing Dispute' in Complaints 2) Upload correct reading and meter photo 3) Correction within 15 days. Helpline: 1912"
+        },
+        "navigateTo": "/grievance",
+        "followUpSuggestions": [
+            "bill dispute",
+            "meter reading submit"
+        ]
+    },
+    {
+        "id": "meter_self_vs_official",
+        "question": "self meter reading aur official reading mein kya fark hai",
+        "keywords": [
+            "self",
+            "meter",
+            "official",
+            "reading",
+            "difference",
+            "fark"
+        ],
+        "variants": [
+            "difference between self and official meter reading",
+            "khud reading dein ya company wale"
+        ],
+        "answer": {
+            "hi": "सेल्फ मीटर रीडिंग आप खुद देते हैं — यह provisional होती है। ऑफिशियल रीडिंग कंपनी का कर्मचारी हर 2 महीने में लेता है। दोनों में 5% से ज्यादा अंतर होने पर inspection होती है।",
+            "en": "Self meter reading is submitted by you — it's provisional. Official reading is taken by company staff every 2 months. If difference exceeds 5%, an inspection is conducted."
+        },
+        "followUpSuggestions": [
+            "meter reading cycle",
+            "submit meter reading"
+        ]
+    },
+    {
+        "id": "meter_cycle",
+        "question": "meter reading cycle dates kya hain",
+        "keywords": [
+            "meter",
+            "reading",
+            "cycle",
+            "date",
+            "schedule",
+            "kab"
+        ],
+        "variants": [
+            "meter reading kab aati hai",
+            "reading cycle schedule",
+            "billing cycle dates"
+        ],
+        "answer": {
+            "hi": "मीटर रीडिंग हर 2 महीने में ली जाती है। आपका सायकल आपके कंज्यूमर नंबर के आधार पर तय होता है। डैशबोर्ड में 'Next Reading Date' देखें। सेल्फ रीडिंग बिलिंग डेट से 5 दिन पहले सबमिट करें।",
+            "en": "Meter readings are taken every 2 months. Your cycle is based on your consumer number. Check 'Next Reading Date' in dashboard. Submit self-reading 5 days before billing date."
+        },
+        "navigateTo": "/dashboard",
+        "followUpSuggestions": [
+            "submit meter reading",
+            "bill download"
+        ]
+    },
+    {
+        "id": "meter_dispute",
+        "question": "meter reading dispute complaint kaise karein",
+        "keywords": [
+            "meter",
+            "reading",
+            "dispute",
+            "complaint",
+            "vivaad"
+        ],
+        "variants": [
+            "disputed meter reading",
+            "meter reading ka vivaad",
+            "meter reading se disagree"
+        ],
+        "answer": {
+            "hi": "मीटर रीडिंग विवाद के लिए: 1) 'शिकायत' में 'Meter Dispute' चुनें 2) अपनी रीडिंग और कंपनी की रीडिंग दोनों लिखें 3) मीटर की फोटो अटैच करें 4) 7 दिन में इंस्पेक्शन होगा। CGRF (Consumer Grievance Redressal Forum) में भी शिकायत कर सकते हैं।",
+            "en": "For meter reading dispute: 1) Select 'Meter Dispute' in Complaints 2) Enter both your and company's reading 3) Attach meter photo 4) Inspection within 7 days. You can also complain to CGRF (Consumer Grievance Redressal Forum)."
+        },
+        "navigateTo": "/grievance",
+        "followUpSuggestions": [
+            "bill dispute",
+            "helpline number"
+        ]
+    },
+    {
+        "id": "fastag_recharge",
+        "question": "FASTag kya hai aur kaise recharge karein",
+        "keywords": [
+            "fastag",
+            "recharge",
+            "toll",
+            "highway",
+            "kaise"
+        ],
+        "variants": [
+            "FASTag recharge karna hai",
+            "toll tag recharge",
+            "FASTag me paisa daalna"
+        ],
+        "answer": {
+            "hi": "FASTag एक RFID-based टोल टैग है जो हाईवे पर ऑटोमैटिक टोल काटता है। SUVIDHA किओस्क पर BBPS के ज़रिये FASTag रिचार्ज करें: 1) 'बिल भुगतान' जाएं 2) 'FASTag' कैटेगरी चुनें 3) FASTag नंबर डालें 4) राशि चुनें 5) UPI/कार्ड/कैश से भुगतान करें।",
+            "en": "FASTag is an RFID-based toll tag for automatic highway toll deduction. Recharge via BBPS on SUVIDHA kiosk: 1) Go to 'Bill Payment' 2) Select 'FASTag' category 3) Enter FASTag number 4) Choose amount 5) Pay via UPI/Card/Cash."
+        },
+        "navigateTo": "/bill-pay-guest",
+        "followUpSuggestions": [
+            "FASTag balance check",
+            "FASTag KYC"
+        ]
+    },
+    {
+        "id": "fastag_banks",
+        "question": "BBPS par kaun se bank ke FASTag support hain",
+        "keywords": [
+            "fastag",
+            "bank",
+            "bbps",
+            "supported",
+            "kaun"
+        ],
+        "variants": [
+            "which bank FASTag can recharge",
+            "supported FASTag banks",
+            "SBI FASTag recharge"
+        ],
+        "answer": {
+            "hi": "BBPS पर SBI, ICICI, HDFC, Axis, Paytm Payments Bank, Kotak, IndusInd, IDFC First, और अन्य 20+ बैंकों के FASTag रिचार्ज हो सकते हैं। किओस्क पर FASTag नंबर डालने पर बैंक ऑटो-डिटेक्ट होता है।",
+            "en": "BBPS supports FASTag from SBI, ICICI, HDFC, Axis, Paytm Payments Bank, Kotak, IndusInd, IDFC First, and 20+ other banks. Bank is auto-detected when you enter FASTag number at kiosk."
+        },
+        "navigateTo": "/bill-pay-guest",
+        "followUpSuggestions": [
+            "FASTag recharge",
+            "FASTag balance"
+        ]
+    },
+    {
+        "id": "fastag_balance",
+        "question": "FASTag balance kaise check karein",
+        "keywords": [
+            "fastag",
+            "balance",
+            "check",
+            "kitna",
+            "bacha"
+        ],
+        "variants": [
+            "FASTag me kitna paisa hai",
+            "toll balance check",
+            "FASTag account balance"
+        ],
+        "answer": {
+            "hi": "FASTag बैलेंस चेक करने के तरीके: 1) SUVIDHA किओस्क पर 'FASTag' सेक्शन में नंबर डालें — बैलेंस दिखेगा 2) अपने बैंक की FASTag ऐप से 3) MyFASTag ऐप से 4) बैंक की नेट बैंकिंग से। SMS 'BAL FASTag_ID' to टोल-फ्री नंबर पर भी चेक कर सकते हैं।",
+            "en": "Check FASTag balance: 1) Enter number in 'FASTag' section on SUVIDHA kiosk — balance shown 2) Via your bank's FASTag app 3) MyFASTag app 4) Bank net banking. You can also SMS 'BAL FASTag_ID' to toll-free number."
+        },
+        "navigateTo": "/bill-pay-guest",
+        "followUpSuggestions": [
+            "FASTag recharge",
+            "FASTag not working"
+        ]
+    },
+    {
+        "id": "fastag_not_working",
+        "question": "FASTag recharge ke baad bhi kaam nahi kar raha",
+        "keywords": [
+            "fastag",
+            "not",
+            "working",
+            "problem",
+            "kaam",
+            "nahi"
+        ],
+        "variants": [
+            "FASTag issue after recharge",
+            "toll nahi kat raha",
+            "FASTag read nahi ho raha"
+        ],
+        "answer": {
+            "hi": "FASTag रिचार्ज के बाद काम नहीं करने के कारण: 1) बैलेंस अपडेट में 30 मिनट लग सकते हैं 2) FASTag windshield पर सही जगह लगा होना चाहिए 3) टैग डैमेज हो सकता है — बैंक से replacement लें 4) KYC अपडेट पेंडिंग हो सकती है। NHAI हेल्पलाइन: 1033",
+            "en": "FASTag not working after recharge: 1) Balance update may take 30 minutes 2) Ensure FASTag is correctly placed on windshield 3) Tag may be damaged — get replacement from bank 4) KYC update may be pending. NHAI helpline: 1033"
+        },
+        "followUpSuggestions": [
+            "FASTag KYC update",
+            "FASTag balance check"
+        ]
+    },
+    {
+        "id": "fastag_kyc",
+        "question": "FASTag KYC update kaise karein",
+        "keywords": [
+            "fastag",
+            "kyc",
+            "update",
+            "aadhaar",
+            "document"
+        ],
+        "variants": [
+            "FASTag KYC pending",
+            "FASTag document update",
+            "FASTag blacklist KYC"
+        ],
+        "answer": {
+            "hi": "FASTag KYC अपडेट: 1) अपने FASTag बैंक की ब्रांच में जाएं 2) आधार, PAN, गाड़ी का RC साथ ले जाएं 3) KYC फॉर्म भरें 4) 48 घंटे में अपडेट होगा। ऑनलाइन भी बैंक ऐप से हो सकता है। KYC पेंडिंग पर FASTag ब्लैकलिस्ट हो सकता है।",
+            "en": "FASTag KYC update: 1) Visit your FASTag bank branch 2) Carry Aadhaar, PAN, vehicle RC 3) Fill KYC form 4) Updated within 48 hours. Can also be done online via bank app. FASTag may be blacklisted if KYC is pending."
+        },
+        "followUpSuggestions": [
+            "FASTag recharge",
+            "FASTag not working"
+        ]
+    },
+    {
+        "id": "ptax_calculate",
+        "question": "property tax kaise calculate hota hai",
+        "keywords": [
+            "property",
+            "tax",
+            "calculate",
+            "hisab",
+            "kitna"
+        ],
+        "variants": [
+            "property tax kitna lagega",
+            "house tax calculation",
+            "sampatti kar formula"
+        ],
+        "answer": {
+            "hi": "प्रॉपर्टी टैक्स = बिल्ट-अप एरिया × बेस रेट × उपयोग फैक्टर × आयु फैक्टर × फ्लोर फैक्टर। रेट आपके शहर और ज़ोन पर निर्भर करता है। SUVIDHA किओस्क पर 'Municipal Services' में 'Tax Calculator' से अनुमानित टैक्स जानें।",
+            "en": "Property Tax = Built-up area × Base rate × Usage factor × Age factor × Floor factor. Rate depends on your city and zone. Use 'Tax Calculator' in 'Municipal Services' on SUVIDHA kiosk for estimated tax."
+        },
+        "navigateTo": "/bill-pay-guest",
+        "followUpSuggestions": [
+            "property tax payment",
+            "property tax exemption"
+        ]
+    },
+    {
+        "id": "ptax_online",
+        "question": "property tax online kaise bhare",
+        "keywords": [
+            "property",
+            "tax",
+            "online",
+            "pay",
+            "bhare",
+            "bhugtan"
+        ],
+        "variants": [
+            "house tax online payment",
+            "property tax bill pay",
+            "sampatti kar online"
+        ],
+        "answer": {
+            "hi": "प्रॉपर्टी टैक्स ऑनलाइन भरने के लिए: 1) SUVIDHA किओस्क पर 'बिल भुगतान' जाएं 2) 'Municipal/Property Tax' चुनें 3) प्रॉपर्टी ID या वॉर्ड नंबर डालें 4) राशि कन्फर्म करें 5) UPI/कार्ड/कैश से भुगतान करें। तुरंत रसीद मिलेगी।",
+            "en": "To pay property tax online: 1) Go to 'Bill Payment' on SUVIDHA kiosk 2) Select 'Municipal/Property Tax' 3) Enter property ID or ward number 4) Confirm amount 5) Pay via UPI/Card/Cash. Instant receipt generated."
+        },
+        "navigateTo": "/bill-pay-guest",
+        "followUpSuggestions": [
+            "property tax receipt",
+            "property tax calculate"
+        ]
+    },
+    {
+        "id": "ptax_receipt",
+        "question": "property tax receipt download kaise karein",
+        "keywords": [
+            "property",
+            "tax",
+            "receipt",
+            "download",
+            "raseed"
+        ],
+        "variants": [
+            "tax receipt chahiye",
+            "property tax paid receipt",
+            "sampatti kar raseed"
+        ],
+        "answer": {
+            "hi": "प्रॉपर्टी टैक्स रसीद: 1) भुगतान के बाद तुरंत स्क्रीन पर दिखेगी 2) 'Download Receipt' या 'Print' बटन दबाएं 3) पुरानी रसीदें डैशबोर्ड के 'Transactions' टैब में उपलब्ध हैं 4) PDF और SMS दोनों विकल्प हैं।",
+            "en": "Property tax receipt: 1) Shown immediately after payment 2) Press 'Download Receipt' or 'Print' 3) Old receipts available in 'Transactions' tab in dashboard 4) PDF and SMS options available."
+        },
+        "navigateTo": "/dashboard",
+        "followUpSuggestions": [
+            "property tax payment",
+            "bill history"
+        ]
+    },
+    {
+        "id": "ptax_senior",
+        "question": "senior citizen ko property tax mein chhoot milti hai kya",
+        "keywords": [
+            "property",
+            "tax",
+            "senior",
+            "citizen",
+            "exemption",
+            "chhoot",
+            "buzurg"
+        ],
+        "variants": [
+            "property tax exemption senior citizen",
+            "buzurg ko tax chhoot",
+            "old age property tax rebate"
+        ],
+        "answer": {
+            "hi": "हां, 60+ आयु के वरिष्ठ नागरिकों को प्रॉपर्टी टैक्स में 10-30% छूट मिलती है (शहर के अनुसार)। 80+ आयु पर अतिरिक्त छूट। आवेदन: 1) नगरपालिका कार्यालय में आयु प्रमाण दें 2) या SUVIDHA किओस्क से ऑनलाइन अप्लाई करें। दिव्यांगजनों को भी छूट मिलती है।",
+            "en": "Yes, senior citizens (60+) get 10-30% property tax rebate (varies by city). Additional rebate for 80+. Apply: 1) Submit age proof at municipal office 2) Or apply online via SUVIDHA kiosk. Differently-abled persons also eligible for rebate."
+        },
+        "followUpSuggestions": [
+            "property tax calculate",
+            "property tax payment"
+        ]
+    },
+    {
+        "id": "ptax_dispute",
+        "question": "property tax dispute ya correction kaise karein",
+        "keywords": [
+            "property",
+            "tax",
+            "dispute",
+            "correction",
+            "galat",
+            "sudhar"
+        ],
+        "variants": [
+            "property tax wrong amount",
+            "tax assessment galat",
+            "property area correction"
+        ],
+        "answer": {
+            "hi": "प्रॉपर्टी टैक्स विवाद/सुधार: 1) 'शिकायत' में 'Property Tax Dispute' चुनें 2) गलत जानकारी बताएं (एरिया, उपयोग प्रकार, मालिक का नाम) 3) सही डॉक्यूमेंट अपलोड करें 4) 30 दिन में रिव्यू होगा। असंतुष्ट होने पर अपीलीय अधिकारी के पास जा सकते हैं।",
+            "en": "Property tax dispute/correction: 1) Select 'Property Tax Dispute' in Complaints 2) Specify incorrect info (area, usage type, owner name) 3) Upload correct documents 4) Review within 30 days. If unsatisfied, approach appellate authority."
+        },
+        "navigateTo": "/grievance",
+        "followUpSuggestions": [
+            "property tax receipt",
+            "grievance status"
+        ]
+    },
+    {
+        "id": "lpg_aadhaar_link",
+        "question": "LPG subsidy ko aadhaar se kaise link karein",
+        "keywords": [
+            "lpg",
+            "subsidy",
+            "aadhaar",
+            "link",
+            "jod"
+        ],
+        "variants": [
+            "gas subsidy aadhaar link",
+            "aadhaar seeding LPG",
+            "subsidy ke liye aadhaar"
+        ],
+        "answer": {
+            "hi": "LPG सब्सिडी आधार से जोड़ने के लिए: 1) अपनी गैस एजेंसी में जाएं 2) आधार और बैंक पासबुक ले जाएं 3) 'Aadhaar Seeding Form' भरें 4) 7 दिन में लिंक हो जाएगा। ऑनलाइन: MyLPG.in पर भी कर सकते हैं। बिना आधार लिंक सब्सिडी नहीं आएगी।",
+            "en": "To link LPG subsidy with Aadhaar: 1) Visit your gas agency 2) Carry Aadhaar and bank passbook 3) Fill 'Aadhaar Seeding Form' 4) Linked within 7 days. Online: Also available on MyLPG.in. Subsidy won't come without Aadhaar linking."
+        },
+        "followUpSuggestions": [
+            "subsidy bank account",
+            "LPG KYC"
+        ]
+    },
+    {
+        "id": "lpg_subsidy_timing",
+        "question": "LPG subsidy bank account mein kab aati hai",
+        "keywords": [
+            "lpg",
+            "subsidy",
+            "bank",
+            "account",
+            "kab",
+            "timing"
+        ],
+        "variants": [
+            "subsidy kab milegi",
+            "gas subsidy credit timing",
+            "DBTL kab aata hai"
+        ],
+        "answer": {
+            "hi": "LPG सब्सिडी सिलेंडर डिलीवरी के 3-7 दिन बाद आधार-लिंक बैंक अकाउंट में आती है (DBTL - Direct Benefit Transfer for LPG)। SMS आएगा। नहीं आई तो: 1) MyLPG.in पर स्टेटस चेक करें 2) बैंक में जाकर पूछें 3) हेल्पलाइन 1800-233-3555 पर कॉल करें।",
+            "en": "LPG subsidy arrives in Aadhaar-linked bank account within 3-7 days after cylinder delivery (DBTL - Direct Benefit Transfer for LPG). SMS notification sent. If not received: 1) Check status on MyLPG.in 2) Enquire at bank 3) Call helpline 1800-233-3555."
+        },
+        "followUpSuggestions": [
+            "subsidy aadhaar link",
+            "subsidy stopped"
+        ]
+    },
+    {
+        "id": "lpg_subsidy_stopped",
+        "question": "LPG subsidy band ho gayi kya karein",
+        "keywords": [
+            "lpg",
+            "subsidy",
+            "band",
+            "stopped",
+            "nahi",
+            "aayi"
+        ],
+        "variants": [
+            "gas subsidy nahi aa rahi",
+            "subsidy cut ho gayi",
+            "subsidy discontinued"
+        ],
+        "answer": {
+            "hi": "LPG सब्सिडी बंद होने के कारण: 1) आधार-बैंक लिंक नहीं है 2) सालाना आय ₹10 लाख से ज्यादा है 3) KYC पेंडिंग है 4) Give-it-Up scheme में नाम है। समाधान: गैस एजेंसी या MyLPG.in पर स्टेटस चेक करें। 'I need subsidy' फॉर्म भरकर वापस ले सकते हैं।",
+            "en": "LPG subsidy stopped reasons: 1) Aadhaar-bank not linked 2) Annual income above ₹10 lakh 3) KYC pending 4) Name in Give-it-Up scheme. Solution: Check status at gas agency or MyLPG.in. Fill 'I need subsidy' form to reclaim."
+        },
+        "followUpSuggestions": [
+            "aadhaar link subsidy",
+            "LPG KYC update"
+        ]
+    },
+    {
+        "id": "lpg_ujjwala",
+        "question": "PM Ujjwala Yojana connection kaise milega",
+        "keywords": [
+            "ujjwala",
+            "yojana",
+            "connection",
+            "free",
+            "bpl",
+            "pmuy"
+        ],
+        "variants": [
+            "free gas connection",
+            "ujjwala scheme apply",
+            "BPL gas connection"
+        ],
+        "answer": {
+            "hi": "PM उज्ज्वला योजना 2.0 के तहत मुफ्त LPG कनेक्शन: पात्रता — BPL परिवार, प्रवासी श्रमिक, या SC/ST। ज़रूरी दस्तावेज: आधार, राशन कार्ड, BPL प्रमाण, बैंक पासबुक। आवेदन: नजदीकी गैस एजेंसी या SUVIDHA किओस्क से। सिलेंडर + चूल्हा + रेगुलेटर मुफ्त मिलता है।",
+            "en": "PM Ujjwala Yojana 2.0 free LPG connection: Eligible — BPL families, migrant workers, SC/ST. Documents: Aadhaar, ration card, BPL certificate, bank passbook. Apply: Nearest gas agency or SUVIDHA kiosk. Free cylinder + stove + regulator provided."
+        },
+        "navigateTo": "/schemes",
+        "followUpSuggestions": [
+            "LPG subsidy link",
+            "government schemes"
+        ]
+    },
+    {
+        "id": "lpg_kyc_update",
+        "question": "LPG KYC update process kya hai",
+        "keywords": [
+            "lpg",
+            "kyc",
+            "update",
+            "process",
+            "pending"
+        ],
+        "variants": [
+            "gas KYC kaise karein",
+            "LPG eKYC",
+            "KYC pending gas connection"
+        ],
+        "answer": {
+            "hi": "LPG KYC अपडेट: 1) गैस एजेंसी में जाएं 2) आधार, PAN, बैंक पासबुक ले जाएं 3) KYC फॉर्म भरें 4) 7 दिन में अपडेट होगा। eKYC: MyLPG.in या IOC/BPCL/HPCL ऐप से भी हो सकता है। KYC न करने पर सब्सिडी रुक सकती है और सिलेंडर ब्लॉक हो सकता है।",
+            "en": "LPG KYC update: 1) Visit gas agency 2) Carry Aadhaar, PAN, bank passbook 3) Fill KYC form 4) Updated within 7 days. eKYC: Also via MyLPG.in or IOC/BPCL/HPCL app. Without KYC, subsidy may stop and cylinder may be blocked."
+        },
+        "followUpSuggestions": [
+            "LPG subsidy status",
+            "gas distributor change"
+        ]
+    },
+    {
+        "id": "error_payment_fail",
+        "question": "payment fail ho gaya kya karein",
+        "keywords": [
+            "payment",
+            "fail",
+            "failed",
+            "error",
+            "unsuccessful",
+            "paise",
+            "wapis"
+        ],
+        "variants": [
+            "payment nahi hua",
+            "transaction failed",
+            "paisa kat gaya bill nahi bhara",
+            "refund kab milega"
+        ],
+        "answer": {
+            "hi": "पेमेंट फेल होने पर: 1) घबराएं नहीं — पैसे 24-48 घंटे में ऑटोमैटिक वापस आ जाते हैं 2) ट्रांजेक्शन रेफरेंस नंबर नोट करें (स्क्रीन या SMS पर दिखता है) 3) 48 घंटे बाद भी पैसे न आएं तो: शिकायत दर्ज करें या हेल्पलाइन 1800-120-1740 पर कॉल करें। BBPS रेफरेंस नंबर से ट्रैक करें।",
+            "en": "If payment fails: 1) Don't worry — money auto-refunds within 24-48 hours 2) Note the transaction reference number (shown on screen or SMS) 3) If not refunded after 48 hours: File complaint or call helpline 1800-120-1740. Track using BBPS reference number."
+        },
+        "navigateTo": "/status",
+        "followUpSuggestions": [
+            "transaction status",
+            "helpline numbers"
+        ]
+    },
+    {
+        "id": "error_otp_expired",
+        "question": "OTP expire ho gaya dobara kaise mangwaye",
+        "keywords": [
+            "otp",
+            "expire",
+            "expired",
+            "timeout",
+            "resend",
+            "dobara"
+        ],
+        "variants": [
+            "OTP khatam ho gaya",
+            "OTP time out",
+            "naya OTP chahiye",
+            "kitni baar resend"
+        ],
+        "answer": {
+            "hi": "OTP एक्सपायर होने पर: 1) 'Resend OTP' बटन दबाएं (30 सेकंड बाद उपलब्ध होगा) 2) अधिकतम 5 बार रिसेंड कर सकते हैं 3) 5 बार के बाद 30 मिनट इंतज़ार करें 4) मोबाइल नेटवर्क चेक करें 5) SMS इनबॉक्स और स्पैम फोल्डर दोनों देखें। OTP 3 मिनट तक valid रहता है।",
+            "en": "If OTP expires: 1) Press 'Resend OTP' (available after 30 seconds) 2) Maximum 5 resend attempts 3) After 5 attempts, wait 30 minutes 4) Check mobile network 5) Check both SMS inbox and spam folder. OTP is valid for 3 minutes."
+        },
+        "followUpSuggestions": [
+            "OTP not received",
+            "login help"
+        ]
+    },
+    {
+        "id": "error_session_timeout",
+        "question": "session timeout ho gaya kya kaam save hua",
+        "keywords": [
+            "session",
+            "timeout",
+            "khatam",
+            "expire",
+            "save",
+            "dobara"
+        ],
+        "variants": [
+            "session end ho gaya",
+            "time khatam ho gaya",
+            "kaam save hua kya",
+            "dobara shuru"
+        ],
+        "answer": {
+            "hi": "सेशन टाइमआउट: 5 मिनट तक कोई गतिविधि न होने पर सेशन खत्म हो जाता है (सुरक्षा के लिए)। क्या सेव हुआ: 1) भुगतान हो चुका हो तो रसीद SMS पर आ जाती है 2) अधूरे फॉर्म सेव नहीं होते 3) फिर से शुरू करने के लिए स्क्रीन टच करें और लॉगिन करें। टाइमर स्क्रीन पर दिखता है।",
+            "en": "Session timeout: Session ends after 5 minutes of inactivity (for security). What's saved: 1) Completed payments — receipt sent via SMS 2) Incomplete forms are NOT saved 3) Touch screen and login again to restart. Timer shown on screen."
+        },
+        "followUpSuggestions": [
+            "login help",
+            "payment status"
+        ]
+    },
+    {
+        "id": "error_network",
+        "question": "internet nahi chal raha offline bill pay ho sakta hai",
+        "keywords": [
+            "internet",
+            "network",
+            "offline",
+            "nahi",
+            "chal",
+            "connection",
+            "error"
+        ],
+        "variants": [
+            "net nahi hai",
+            "wifi down",
+            "no internet",
+            "kab try karein"
+        ],
+        "answer": {
+            "hi": "नेटवर्क एरर होने पर: 1) किओस्क अपने नेटवर्क पर चलता है — आमतौर पर यह समस्या अस्थायी होती है 2) 2-3 मिनट इंतज़ार करें और दोबारा try करें 3) ऑफलाइन बिल भुगतान संभव नहीं (सुरक्षा कारणों से) 4) नजदीकी Jan Seva Kendra या बैंक में जाएं 5) किओस्क पर 'Report Issue' बटन दबाएं। तकनीकी टीम का नंबर: 1800-120-1740",
+            "en": "On network error: 1) Kiosk runs on its own network — usually temporary 2) Wait 2-3 minutes and retry 3) Offline bill payment not possible (for security) 4) Visit nearest Jan Seva Kendra or bank 5) Press 'Report Issue' on kiosk. Technical helpline: 1800-120-1740"
+        },
+        "followUpSuggestions": [
+            "nearest seva kendra",
+            "helpline numbers"
+        ]
+    },
+    {
+        "id": "error_upload_fail",
+        "question": "document upload nahi ho raha kya karein",
+        "keywords": [
+            "document",
+            "upload",
+            "fail",
+            "error",
+            "format",
+            "size"
+        ],
+        "variants": [
+            "file upload nahi hua",
+            "document rejected",
+            "supported formats",
+            "size limit"
+        ],
+        "answer": {
+            "hi": "डॉक्यूमेंट अपलोड फेल होने पर: 1) सपोर्टेड फॉर्मेट: JPG, PNG, PDF 2) फ़ाइल साइज़ लिमिट: अधिकतम 5 MB 3) स्कैन क्वालिटी: कम से कम 300 DPI 4) इमेज धुंधली या कटी नहीं होनी चाहिए 5) किओस्क के स्कैनर से सीधे स्कैन करें — ऑटो-ऑप्टिमाइज़ होगा। समस्या बनी रहे तो काउंटर पर सहायता लें।",
+            "en": "If document upload fails: 1) Supported formats: JPG, PNG, PDF 2) File size limit: Max 5 MB 3) Scan quality: Minimum 300 DPI 4) Image should not be blurry or cropped 5) Scan directly from kiosk scanner — auto-optimized. If problem persists, get help at counter."
+        },
+        "followUpSuggestions": [
+            "counter service",
+            "document requirements"
+        ]
+    },
+    {
+        "id": "error_account_not_found",
+        "question": "account nahi mila consumer number verify kaise karein",
+        "keywords": [
+            "account",
+            "not",
+            "found",
+            "consumer",
+            "number",
+            "galat",
+            "verify"
+        ],
+        "variants": [
+            "account nahi mil raha",
+            "wrong consumer number",
+            "consumer number galat",
+            "kaise verify karein"
+        ],
+        "answer": {
+            "hi": "अकाउंट नहीं मिलने पर: 1) कंज्यूमर नंबर दोबारा चेक करें — बिल पर ऊपर लिखा होता है 2) पूरा नंबर डालें (शहर कोड सहित) 3) सही सर्विस प्रोवाइडर चुनें (MSEDCL, BESCOM, TATA Power आदि) 4) पुराने बिल की फोटो से नंबर मिलान करें 5) फिर भी न मिले तो काउंटर पर हेल्प लें — हेल्पलाइन: 1912 (बिजली), 1800-11-4477 (पानी)।",
+            "en": "If account not found: 1) Re-check consumer number — it's on top of your bill 2) Enter complete number (including city code) 3) Select correct service provider (MSEDCL, BESCOM, TATA Power etc.) 4) Match number from old bill photo 5) If still not found, get help at counter — Helpline: 1912 (electricity), 1800-11-4477 (water)."
+        },
+        "followUpSuggestions": [
+            "consumer number location",
+            "counter service"
+        ]
     }
 ]

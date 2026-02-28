@@ -39,7 +39,7 @@ export default function Payment() {
 
                 {/* UPI */}
                 <div className="kiosk-card bg-white mb-3 overflow-hidden">
-                    <button onClick={() => setMethod(method === 'upi' ? null : 'upi')} className="w-full p-4 flex items-center justify-between text-left">
+                    <button onClick={() => setMethod(method === 'upi' ? null : 'upi')} data-blind-option="1" aria-label="UPI Payment" className="w-full p-4 flex items-center justify-between text-left">
                         <div className="flex items-center gap-3"><Smartphone size={24} className="text-navy" /><div><h3 className="font-bold text-navy">{t('payment.upi.title')}</h3><p className="text-xs text-text-secondary">{t('payment.upi.recommended')}</p></div></div>
                         <span className="px-2 py-0.5 bg-green-100 text-green-700 text-xs font-medium rounded-full">Recommended</span>
                     </button>
@@ -59,7 +59,7 @@ export default function Payment() {
 
                 {/* Card */}
                 <div className="kiosk-card bg-white mb-3 overflow-hidden">
-                    <button onClick={() => setMethod(method === 'card' ? null : 'card')} className="w-full p-4 flex items-center gap-3 text-left">
+                    <button onClick={() => setMethod(method === 'card' ? null : 'card')} data-blind-option="2" aria-label="Card Payment" className="w-full p-4 flex items-center gap-3 text-left">
                         <CreditCard size={24} className="text-navy" /><div><h3 className="font-bold text-navy">{t('payment.card.title')}</h3><p className="text-xs text-text-secondary">Visa • Mastercard • RuPay</p></div>
                     </button>
                     {method === 'card' && (
@@ -78,7 +78,7 @@ export default function Payment() {
 
                 {/* Cash */}
                 <div className="kiosk-card bg-white mb-3 overflow-hidden">
-                    <button onClick={() => setMethod(method === 'cash' ? null : 'cash')} className="w-full p-4 flex items-center gap-3 text-left">
+                    <button onClick={() => setMethod(method === 'cash' ? null : 'cash')} data-blind-option="3" aria-label="Cash Payment" className="w-full p-4 flex items-center gap-3 text-left">
                         <Banknote size={24} className="text-navy" /><div><h3 className="font-bold text-navy">{t('payment.cash.title')}</h3><p className="text-xs text-text-secondary">{t('payment.cash.instructions')}</p></div>
                     </button>
                     {method === 'cash' && (

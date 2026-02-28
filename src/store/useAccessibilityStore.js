@@ -6,6 +6,12 @@ const useAccessibilityStore = create((set) => ({
     screenReaderMode: false,
     reducedMotion: false,
 
+    /* ─── Blind Mode ─── */
+    isBlindMode: false,
+    headphoneMode: false,
+    currentPageNarration: '',
+    blindBuddyLog: [],   // live log of spoken text for demo panel
+
     toggleHighContrast: () => set((s) => {
         const next = !s.highContrast;
         if (next) document.body.classList.add('high-contrast');
@@ -24,6 +30,21 @@ const useAccessibilityStore = create((set) => ({
 
     toggleScreenReader: () => set((s) => ({ screenReaderMode: !s.screenReaderMode })),
     toggleReducedMotion: () => set((s) => ({ reducedMotion: !s.reducedMotion })),
+
+    /* ─── Blind mode setters ─── */
+    enableBlindMode: () => set(() => {
+        document.body.classList.add('blind-mode');
+        return { isBlindMode: true };
+    }),
+    disableBlindMode: () => set(() => {
+        document.body.classList.remove('blind-mode');
+        return { isBlindMode: false, blindBuddyLog: [] };
+    }),
+    toggleHeadphoneMode: () => set((s) => ({ headphoneMode: !s.headphoneMode })),
+    setCurrentPageNarration: (n) => set({ currentPageNarration: n }),
+    addBlindBuddyLog: (text) => set((s) => ({
+        blindBuddyLog: [{ time: new Date().toLocaleTimeString(), text }, ...s.blindBuddyLog].slice(0, 50),
+    })),
 }));
 
 export default useAccessibilityStore;
